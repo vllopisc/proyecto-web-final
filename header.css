@@ -1,0 +1,252 @@
+:root {
+    --color-primary: #4D754D; /* Verde principal */
+    --color-primary-hover: #345134; /* Verde oscuro para :hover */
+    --color-secondary: #9c9c9c; /* Gris secundario */
+    --color-bg-body: #eeeeee; /* Fondo general de la web (evita blanco puro) */
+    --color-bg-card: #ffffff;  /* Blanco para tarjetas (destaca sobre el body) */
+    --color-text-main: #333333; /* Gris antracita para el cuerpo (evita negro puro) */
+    --color-text-inverse: #ffffff; /* Texto blanco sobre fondos oscuros */
+    --color-link: #595959;
+    --color-link-hover: #000000;
+}
+
+
+
+
+
+
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    /* Base 1rem = 16px */
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: var(--color-text-main);
+    font-size: 1rem;
+    line-height: 1.5;
+    background-color: var(--color-bg-body);
+}
+
+
+
+
+
+/* DEFINIMOS ANCHO DE LOS CONTENENDORES */
+.container {
+    width: 100%;
+    max-width: 1224px;
+    margin: 0 auto;
+    /* border: 1px dotted rgb(125, 125, 125); */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ESTILOS HEADER*/
+.menu {
+    display: flex; /* Pone logo y enlaces en fila */
+    justify-content: space-between; /*  Logo a la izquierda, enlaces a la derecha */
+  align-items: center; /*  Centra verticalmente todo */
+    height: 4.5rem;  /*  Altura fija del menú */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Enlace del Logotipo */
+.menu__logo-link {
+    display: flex;
+    align-items: center; /* Centra el logo verticalmente */
+    height: 100%;  /*  Ocupa toda la altura del menú (72px) */
+    /* border: 1px dotted rgb(83, 83, 83);   */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.menu__logo-img {
+    display: block; /* EVITA espacio fantasma debajo */
+    height: 2.5rem; /* 40px (Múltiplo de 8) */
+}
+
+
+
+
+
+
+
+/* Lista de Navegación */
+.menu__list {
+    display: flex; /*  Pone los enlaces en fila (no en columna) */
+    align-items: center;
+    list-style: none; /*  Elimina los puntitos de la lista */
+    gap: 1.5rem;  /* 24px (Medianil / Regla del 8) AÑADE espacio entre enlaces */
+ /* border: 1px dotted rgb(83, 83, 83); */
+}
+
+
+/* Items y Enlaces */
+.menu__item {
+    display: flex;
+}
+
+.menu__link {
+    text-decoration: none;
+    color: var(--color-link);
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+    /* El valor ease es el comportamiento suave por defecto del navegador: arranca ligeramente despacio, acelera en la mitad y vuelve a frenar suavemente al llegar al color final. */
+}
+
+.menu__link:hover {
+    text-decoration: underline;
+    color: var(--color-link-hover);
+}
+
+
+
+
+
+/* HEADER CON ICONO DE LOGIN */
+
+
+
+.menu__user-link {
+    color: var(--color-primary);
+    background-color: var(--color-bg-body); /* Fondo suave */
+    width: 2.25rem;  /* 36px (Múltiplo de 8 o cercano) */
+    height: 2.25rem;
+    border-radius: 50%; /* Hace el botón circular */
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centra el icono exacto en la bola */
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.menu__user-link:hover {
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse); /* Invierte los colores al pasar el ratón */
+}
+
+
+
+
+
+
+
+
+
+/* HEADER CON SELECTOR IDIOMA */
+
+
+/* Selector de Idioma */
+.menu__lang {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem; /* 4px de separación interna */
+    font-size: 0.875rem; /* 14px */
+    font-weight: 600;
+}
+
+.menu__lang-link {
+    text-decoration: none;
+    color: var(--color-link);
+    transition: color 0.2s ease;
+}
+
+.menu__lang-link:hover {
+    color: var(--color-primary-hover);
+}
+
+/* Modificador BEM para el idioma seleccionado activo */
+.menu__lang-link--active {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.menu__lang-separator {
+    color: var(--color-secondary);
+    user-select: none; /* Evita que la barra vertical se seleccione al arrastrar el ratón */
+}

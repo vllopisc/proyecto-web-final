@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 2.14: Unidades de Medida en CSS - ONG Verde</title>
+    <link rel="stylesheet" href="214medidas.css">
+</head>
+
+<body>
+
+    <!-- PORTADA DE LA PÁGINA (Uso de vh para altura adaptativa) -->
+    <header class="portada-hero">
+        <h1>2.14: Unidades de Medida</h1>
+        <p>Demostración práctica de unidades absolutas (px) y relativas (rem, em, %, vh/vw).</p>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL (Uso de % y max-width en rem) -->
+    <main class="contenedor-principal">
+
+        <!-- BLOQUE 1: BASE RAÍZ Y ESCALA TIPOGRÁFICA EN REM -->
+        <section class="seccion">
+            <h2>1. Sistema escalable con unidades <code>rem</code></h2>
+            <p>
+                Al fijar <code>html { font-size: 16px; }</code>, el valor de <code>1rem</code> equivale exactamente a 16px.
+                Toda la escala tipográfica se calcula proporcionalmente respecto a la raíz:
+            </p>
+
+            <article class="caja-ejemplo">
+                <h1>Encabezado H1 (2rem = 32px)</h1>
+                <h2>Encabezado H2 (1.75rem = 28px)</h2>
+                <h3>Encabezado H3 (1.5rem = 24px)</h3>
+                <h4>Encabezado H4 (1.25rem = 20px)</h4>
+                <h5>Encabezado H5 (1.125rem = 18px)</h5>
+                <h6>Encabezado H6 (1rem = 16px)</h6>
+                <p>Párrafo de cuerpo de texto (1rem = 16px). Si el usuario cambia el tamaño del texto en el navegador por accesibilidad, toda la página escalará de forma fluida.</p>
+            </article>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+        <!-- BLOQUE 2: UNIDADES ABSOLUTAS (PX) -->
+        <section class="seccion">
+            <h2>2. Unidades Absolutas: Píxel (<code>px</code>)</h2>
+            <p>Los píxeles son fijos y no escalan. Su uso principal en maquetación moderna es la definición de bordes finos y precisos.</p>
+
+            <article class="tarjeta-borde-px">
+                <h3>Tarjeta con borde fijo en píxeles</h3>
+                <p>Esta tarjeta utiliza <code>border: 1px solid #cccccc;</code> para garantizar una línea fina y nítida en cualquier pantalla.</p>
+            </article>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+        <!-- BLOQUE 3: UNIDAD RELATIVA EM EN COMPONENTES -->
+        <section class="seccion">
+            <h2>3. Unidad <code>em</code> en componentes autónomos</h2>
+            <p>
+                La unidad <code>em</code> toma como referencia el <code>font-size</code> de su propio elemento.
+                Al cambiar la fuente del botón, sus rellenos (<code>padding</code>) escalan automáticamente sin romper la proporción:
+            </p>
+
+            <article class="caja-ejemplo">
+                <!-- Botón de tamaño estándar -->
+                <button class="boton-em boton-normal">
+                    Botón Normal (font-size: 1rem)
+                </button>
+
+                <!-- Botón de tamaño grande con la misma regla de padding en em -->
+                <button class="boton-em boton-grande">
+                    Botón Grande (font-size: 1.5rem)
+                </button>
+            </article>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+        <!-- BLOQUE 4: PORCENTAJE (%)-->
+        <section class="seccion">
+            <h2>4. Porcentaje (<code>%</code>)</h2>
+            <p>Unidades que toman como referencia la caja contenedora o la ventana visible del navegador.</p>
+
+            <article class="caja-ejemplo">
+                <div class="caja-porcentaje">
+                    <p>Esta caja interior ocupa el <strong>80% del ancho (width: 80%)</strong> de su elemento padre.</p>
+                </div>
+            </article>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+<!-- BLOQUE 5: UNIDADES DEL VIEWPORT (VW / VH) -->
+<section class="seccion">
+    <h2>5. Unidades del Viewport (<code>vw</code> / <code>vh</code>)</h2>
+    <p>
+        Toman como referencia la ventana visible del navegador (<em>viewport</em>). 
+        <code>1vh</code> es el 1% del alto de la pantalla y <code>1vw</code> es el 1% del ancho.
+    </p>
+
+    <!-- Ejemplo 1: Portada Hero que ocupa la mitad de la pantalla de alto (50vh) -->
+    <div class="portada-hero-pantalla">
+        <div class="contenido-hero">
+            <h3>Campaña Reforestación ONG </h3>
+            <p>Sección Hero ajustada a <code>min-height: 50vh</code> (50% del alto visible del navegador).</p>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    </main>
+
+
+                    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+</body>
+
+</html>

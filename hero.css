@@ -1,0 +1,461 @@
+:root {
+    --color-primary: #4D754D;
+    /* Verde principal */
+    --color-primary-hover: #345134;
+    /* Verde oscuro para :hover */
+    --color-secondary: #9c9c9c;
+    /* Gris secundario */
+    --color-bg-body: #eeeeee;
+    /* Fondo general de la web (evita blanco puro) */
+    --color-bg-card: #ffffff;
+    /* Blanco para tarjetas (destaca sobre el body) */
+    --color-text-main: #333333;
+    /* Gris antracita para el cuerpo (evita negro puro) */
+    --color-text-inverse: #ffffff;
+    /* Texto blanco sobre fondos oscuros */
+    --color-link: #595959;
+    --color-link-hover: #000000;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    /* Base 1rem = 16px */
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: var(--color-text-main);
+    font-size: 1rem;
+    line-height: 1.5;
+    background-color: var(--color-bg-body);
+}
+
+/* DEFINIMOS ANCHO DE LOS CONTENENDORES */
+.container {
+    width: 100%;
+    max-width: 1224px;
+    margin: 0 auto;
+    /* overflow: hidden; */
+    /* border: 1px dotted rgb(125, 125, 125); */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ESTILOS HERO full width*/
+
+.herofull {
+    width: 100%;
+    min-height: 70vh;
+    /* Usamos min-height para evitar desbordamientos en móvil */
+    background-image: url(img/pine-watt-2Hzmz15wGik-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* Permite centrar el .container si se usa altura en viewport */
+    display: flex;
+    align-items: center;
+
+    /* Efecto parallax */
+    /* background-attachment: fixed;  */
+}
+
+.herofull__contenedor {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+    /* Gestiona todo el espaciado interno de forma uniforme */
+    width: 100%;
+
+}
+
+
+.herofull__titulo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-text-inverse);
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.961);
+    text-align: center;
+}
+
+.herofull__texto {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    /* 8px */
+    text-align: center;
+    color: var(--color-text-inverse);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    max-width: 40rem;
+    /* Limita el ancho para que el texto haga saltos naturales y legibles */
+    line-height: 1.5;
+}
+
+
+.herofull__cta {
+    padding: 0.85rem 2rem;
+    /* Padding horizontal en lugar de width fijo */
+    margin-top: 1.5rem;
+    background: var(--color-primary);
+    color: var(--color-text-inverse);
+    text-decoration: none;
+    border-radius: 0.5rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.herofull__cta:hover {
+    background: var(--color-primary-hover);
+    color: var(--color-text-inverse);
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   SECCIÓN HERO (ALINEADO A LA MITAD IZQUIERDA)
+   ========================================================================== */
+
+.hero-left {
+    width: 100%;
+    min-height: 70vh;
+    padding: 2rem 1rem;
+    
+    background-image: url('img/pine-watt-2Hzmz15wGik-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Centrado vertical de todo el contenedor en la pantalla */
+    display: flex;
+    align-items: center;
+}
+
+.hero-left__contenedor {
+    width: 100%; /* Ocupa el ancho delimitado por .container (max-width: 1224px) */
+}
+
+/* BLOQUE DE LA MITAD IZQUIERDA */
+.hero-left__columna {
+    width: 50%;             /* Ocupa exactamente la mitad del contenedor */
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;    /* Centra el H1, P y CTA horizontalmente entre ellos */
+    text-align: center;     /* Centra las líneas de texto dentro del título y párrafo */
+}
+
+.hero-left__titulo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-text-inverse);
+    line-height: 1.2;
+}
+
+.hero-left__texto {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    color: var(--color-text-inverse);
+    line-height: 1.5;
+}
+
+.hero-left__cta {
+    padding: 0.85rem 2rem;
+    margin-top: 1.5rem;
+    background: var(--color-primary);
+    color: var(--color-text-inverse);
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.hero-left__cta:hover {
+    background: var(--color-primary-hover);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   SECCIÓN HERO (ALINEADO A LA MITAD DERECHA)
+   ========================================================================== */
+
+.hero-right {
+    width: 100%;
+    min-height: 70vh;
+    padding: 2rem 1rem;
+    
+    background-image: linear-gradient(#00000093, #0000002c), 
+                      url('img/pine-watt-2Hzmz15wGik-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Centrado vertical de todo el bloque en la pantalla */
+    display: flex;
+    align-items: center;
+}
+
+.hero-right__contenedor {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; /* REGLA CLAVE: Empuja la columna de 50% hacia la derecha */
+}
+
+/* BLOQUE DE LA MITAD DERECHA */
+.hero-right__columna {
+    width: 50%;             /* Ocupa solo la mitad derecha del contenedor */
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;    /* Centra el H1, P y CTA entre sí en ese bloque */
+    text-align: center;     /* Centra el texto multilínea */
+}
+
+.hero-right__titulo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-text-inverse);
+    line-height: 1.2;
+}
+
+.hero-right__texto {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    color: var(--color-text-inverse);
+    line-height: 1.5;
+}
+
+.hero-right__cta {
+    padding: 0.85rem 2rem;
+    margin-top: 1.5rem;
+    background: var(--color-primary);
+    color: var(--color-text-inverse);
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.hero-right__cta:hover {
+    background: var(--color-primary-hover);
+}
+

@@ -1,0 +1,350 @@
+/* ==========================================================================
+   2.12: LISTAS EN CSS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   RESET GLOBAL Y ESTILOS BASE 
+   -------------------------------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #333333;
+    background-color: #eeeeee;
+    padding: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cabecera {
+    background-color: #3f663f;
+    color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-bottom: 4px solid #2a472a;
+}
+
+.cabecera h1 {
+    margin-bottom: 8px;
+}
+
+.seccion {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 24px;
+    border: 1px solid #cccccc;
+}
+
+.seccion h2 {
+    color: #3f663f;
+    margin-bottom: 12px;
+}
+
+.seccion p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.caja-ejemplo {
+    background-color: #f9f9f9;
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 16px;
+}
+
+.caja-ejemplo h3 {
+    color: #3f663f;
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   1. ESTILOS DE MARCADOR EN LISTAS DESORDENADAS (<ul>)
+   ========================================================================== */
+
+.lista-disc {
+    list-style-type: disc; /* Círculo relleno (por defecto) */
+    padding-left: 20px;
+}
+
+.lista-circle {
+    list-style-type: circle; /* Círculo con borde (hueco por dentro) */
+    padding-left: 20px;
+}
+
+/* Ejemplo destacado de los apuntes */
+ul.requisitos {
+    list-style-type: square; /* Cuadrado relleno */
+    padding-left: 20px;
+}
+
+ul.requisitos li {
+    margin-bottom: 6px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   2. ESTILOS DE MARCADOR EN LISTAS ORDENADAS (<ol>)
+   ========================================================================== */
+
+.lista-decimal {
+    list-style-type: decimal; /* Numeración arábiga (1, 2, 3...) */
+    padding-left: 20px;
+}
+
+.lista-lower-alpha {
+    list-style-type: lower-alpha; /* Letras minúsculas (a, b, c...) */
+    padding-left: 20px;
+}
+
+.lista-upper-alpha {
+    list-style-type: upper-alpha; /* Letras mayúsculas (A, B, C...) */
+    padding-left: 20px;
+}
+
+.lista-upper-roman {
+    list-style-type: upper-roman; /* Números romanos (I, II, III...) */
+    padding-left: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   3. ELIMINAR VIÑETAS O NÚMEROS (LIST-STYLE: NONE)
+   ========================================================================== */
+
+/* Elimina completamente los puntos o números de la lista */
+.menu__list,
+.footer__lista {
+    list-style: none;
+}
+
+/* Estilizado del menú de navegación mediante display: inline-block */
+.menu__item {
+    display: inline-block; /* Coloca los ítems en fila horizontal */
+    margin-right: 12px;
+
+
+/* Antiguamente, cuando no existía Flexbox, los maquetadores tenían que convertir los < li > en inline-block para ponerlos en horizontal, sufriendo los espacios en blanco del HTML y ajustando márgenes a mano. Para este ejemplo utilizaremos inline-block ya que aun no hemos visto Flexbox. */
+
+
+}
+
+.menu__enlace {
+    display: inline-block;
+    background-color: #3f663f;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.menu__enlace:hover {
+    background-color: #2a472a;
+}
+
+/* Estilizado de la lista del pie de página */
+.footer-demo {
+    background-color: #3f663f;
+    padding: 16px;
+    border-radius: 4px;
+}
+
+.footer__lista li {
+    margin-bottom: 8px;
+}
+
+.footer__lista a {
+    color: #ffffff;
+    text-decoration: underline;
+}

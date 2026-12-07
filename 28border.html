@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 2.8: Propiedad Border - ONG Verde</title>
+    <link rel="stylesheet" href="28border.css">
+</head>
+
+<body>
+
+    <!-- CABECERA DE LA PÁGINA (Ejemplo de border-bottom específico) -->
+    <header class="cabecera">
+        <h1>2.8: Los Bordes en CSS</h1>
+        <p>Muestrario práctico de bordes</p>
+    </header>
+
+    <main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 1: PROPIEDADES INDIVIDUALES Y ESTILOS -->
+        <section class="seccion">
+            <h2>1. Propiedades individuales y estilos (border-style)</h2>
+            <p>Recuerda: si no se define <code>border-style</code>, el borde no se mostrará en pantalla.</p>
+
+            <!-- Ejemplo analítico: 3 propiedades separadas -->
+            <div class="caja-analitica">
+                <h3>Caja analítica</h3>
+                <p>Esta caja define <code>border-width</code>, <code>border-style</code> y <code>border-color</code> por separado.</p>
+            </div>
+
+            <!-- Muestrario de valores para border-style -->
+            <h3>Valores comunes de border-style:</h3>
+
+            <div class="caja-estilo estilo-solid">
+                Borde <code>solid</code>: Línea continua estándar.
+            </div>
+
+            <div class="caja-estilo estilo-dashed">
+                Borde <code>dashed</code>: Línea discontinua.
+            </div>
+
+            <div class="caja-estilo estilo-dotted">
+                Borde <code>dotted</code>: Línea a base de puntos decorativos.
+            </div>
+
+            <div class="caja-estilo estilo-double">
+                Borde <code>double</code>: Línea doble paralela.
+            </div>
+
+            <!-- Reset de borde con none -->
+            <p>Eliminar bordes por defecto en botones:</p>
+            <button class="boton-reset">Botón con <code>border: none</code></button>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 2: PROPIEDAD ABREVIADA (SHORTHAND) -->
+        <section class="seccion">
+            <h2>2. Propiedad abreviada (Shorthand property)</h2>
+            <p>Sintaxis profesional: <code>border: [grosor] [estilo] [color];</code></p>
+
+            <article class="tarjeta">
+                <h3>Noticia: Campaña de Reforestación</h3>
+                <p>Tarjeta delimitada mediante una sola línea de CSS: <code>border: 2px solid #e0e0e0;</code></p>
+            </article>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 3: BORDES ESPECÍFICOS POR LADO -->
+        <section class="seccion">
+            <h2>3. Bordes específicos por lado</h2>
+
+            <!-- Borde izquierdo (border-left) para llamadas de atención -->
+            <article class="noticia-destacada">
+                <h3>Llamada de atención urgente</h3>
+                <p>Esta cita destacada utiliza <code>border-left: 4px solid #e65100;</code> para llamar la atención del lector.</p>
+            </article>
+
+            <!-- Borde superior (border-top) como acento decorativo -->
+            <div class="tarjeta-acento">
+                <h3>Proyecto Educación Ambiental</h3>
+                <p>Tarjeta con acento superior mediante <code>border-top: 4px solid #3f663f;</code> y un borde sutil alrededor.</p>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 4: BORDES REDONDEADOS (BORDER-RADIUS) -->
+        <section class="seccion">
+            <h2>4. Bordes redondeados (border-radius)</h2>
+
+            <!-- 1. Suavizado en múltiplos de 8px -->
+            <div class="tarjeta-suave">
+                <h3>Tarjeta con esquinas suavizadas</h3>
+                <p>Aplica <code>border-radius: 8px;</code> para mantener la coherencia con la rejilla de 8px.</p>
+            </div>
+
+            <!-- 2. Elemento circular perfecto (50%) -->
+            <div class="bloque-avatar">
+                <h3>Avatar circular de voluntario</h3>
+                <img src="img/testimonio1.jpg" alt="Fotografía de María" class="avatar">
+                <p>Con <code>width</code> y <code>height</code> idénticos (64px) y <code>border-radius: 50%;</code> se crea un círculo perfecto.</p>
+            </div>
+
+            <!-- 3. Redondeado independiente por esquina -->
+            <div class="tarjeta-esquinas">
+                <div class="tarjeta-esquinas__cabecera">
+                    Cabecera con <code>border-radius: 8px 8px 0 0;</code>
+                </div>
+                <div class="tarjeta-esquinas__cuerpo">
+                    <p>Solo se han redondeado las esquinas superiores de la etiqueta de título.</p>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+    </main>
+
+</body>
+
+</html>

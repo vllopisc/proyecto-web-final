@@ -1,0 +1,1679 @@
+:root {
+    --color-primary: #4D754D;
+    /* Verde principal */
+    --color-primary-hover: #345134;
+    /* Verde oscuro para :hover */
+    --color-secondary: #9c9c9c;
+    /* Gris secundario */
+    --color-bg-body: #eeeeee;
+    /* Fondo general de la web (evita blanco puro) */
+    --color-bg-card: #ffffff;
+    /* Blanco para tarjetas (destaca sobre el body) */
+    --color-text-main: #333333;
+    /* Gris antracita para el cuerpo (evita negro puro) */
+    --color-text-inverse: #ffffff;
+    /* Texto blanco sobre fondos oscuros */
+    --color-link: #595959;
+    --color-link-hover: #000000;
+}
+
+
+
+
+
+
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    /* Base 1rem = 16px */
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: var(--color-text-main);
+    font-size: 1rem;
+    line-height: 1.5;
+    background-color: var(--color-bg-body);
+
+    /* REGLAS PARA STICKY FOOTER */
+    min-height: 100vh;
+    /* Garantiza que la pantalla mida como mínimo el 100% de la ventana */
+    display: flex;
+    flex-direction: column;
+    /* Apila <header>, <main> y <footer> en columna */
+}
+
+main {
+    flex-grow: 1;
+    /* Absorbe el espacio libre sobrante y empuja al footer abajo del todo */
+}
+
+
+/* IMÁGENES ADAPTATIVAS */
+img {
+    max-width: 100%;
+    /* Evita que la imagen sea más ancha que la caja o pantalla en la que está. 
+       Si el móvil es pequeño, la imagen se encogerá automáticamente para encajar 
+       sin provocar scroll horizontal. */
+    height: auto;
+    /* Mantiene las proporciones originales de la imagen mientras se encoge, 
+       evitando que se vea deformada, aplastada o estirada. */
+    display: block;
+    /* Elimina un pequeño espacio en blanco que los navegadores añaden 
+       por defecto debajo de las imágenes al tratarlas como si fueran texto. */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* DEFINIMOS ANCHO DE LOS CONTENENDORES */
+.container {
+    width: 100%;
+    /* En móviles, queremos que ocupe todo el ancho disponible de la pantalla */
+    max-width: 1224px;
+    margin: 0 auto;
+    /* border: 1px dotted rgb(125, 125, 125); */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ESTILOS HEADER*/
+
+
+.menu {
+    display: flex;
+    /* Pone logo y enlaces en fila */
+    justify-content: space-between;
+    /*  Logo a la izquierda, enlaces a la derecha */
+    align-items: center;
+    /*  Centra verticalmente todo */
+    height: 4.5rem;
+    /*  Altura fija del menú */
+}
+
+
+/* Enlace del Logotipo */
+.menu__logo-link {
+    display: flex;
+    align-items: center;
+    /* Centra el logo verticalmente */
+    height: 100%;
+    /*  Ocupa toda la altura del menú (72px) */
+    /* border: 1px dotted rgb(83, 83, 83);   */
+}
+
+.menu__logo-img {
+    display: block;
+    /* EVITA espacio fantasma debajo */
+    height: 2.5rem;
+    /* 40px (Múltiplo de 8) */
+}
+
+/* Lista de Navegación */
+.menu__list {
+    display: flex;
+    /*  Pone los enlaces en fila (no en columna) */
+    align-items: center;
+    list-style: none;
+    /*  Elimina los puntitos de la lista */
+    gap: 1.5rem;
+    /* 24px (Medianil / Regla del 8) AÑADE espacio entre enlaces */
+    /* border: 1px dotted rgb(83, 83, 83); */
+}
+
+
+/* Items y Enlaces */
+.menu__item {
+    display: flex;
+}
+
+.menu__link {
+    text-decoration: none;
+    color: var(--color-link);
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+    /* El valor ease es el comportamiento suave por defecto del navegador: arranca ligeramente despacio, acelera en la mitad y vuelve a frenar suavemente al llegar al color final. */
+}
+
+.menu__link:hover {
+    text-decoration: underline;
+    color: var(--color-link-hover);
+}
+
+
+.menu__user-link {
+    color: var(--color-primary);
+    background-color: var(--color-bg-body);
+    /* Fondo suave */
+    width: 2.25rem;
+    /* 36px (Múltiplo de 8 o cercano) */
+    height: 2.25rem;
+    border-radius: 50%;
+    /* Hace el botón circular */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Centra el icono exacto en la bola */
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.menu__user-link:hover {
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse);
+    /* Invierte los colores al pasar el ratón */
+}
+
+
+
+/* MENÚ HAMBURGUESA */
+
+/* TRUCO CHECKBOX: Ocultamos la casilla siempre */
+.menu__checkbox {
+    display: none;
+}
+
+/* Ocultamos el icono de hamburguesa en desktop y aplicamos área táctil */
+.menu__hamburguesa {
+    display: none;
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.75rem;
+    /* Área de 48px */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SECCIÓN HERO (ALINEADO A LA MITAD DERECHA)*/
+
+.hero-right {
+    width: 100%;
+    min-height: 80vh;
+    padding: 2rem 1rem;
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('img/fondohero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Centrado vertical de todo el bloque en la pantalla */
+    display: flex;
+    align-items: center;
+}
+
+.hero-right__contenedor {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    /* REGLA CLAVE: Empuja la columna de 50% hacia la derecha */
+}
+
+/* BLOQUE DE LA MITAD DERECHA */
+.hero-right__columna {
+    width: 50%;
+    /* Ocupa solo la mitad derecha del contenedor */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Centra el H1, P y CTA entre sí en ese bloque */
+    text-align: center;
+    /* Centra el texto multilínea */
+}
+
+.hero-right__titulo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-text-inverse);
+    line-height: 1.2;
+}
+
+.hero-right__texto {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    color: var(--color-text-inverse);
+    line-height: 1.5;
+}
+
+.hero-right__cta {
+    padding: 0.85rem 2rem;
+    margin-top: 1.5rem;
+    background: var(--color-primary);
+    color: var(--color-text-inverse);
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.hero-right__cta:hover {
+    background: var(--color-primary-hover);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* NOTICIAS */
+
+.noticias {
+    padding: 3rem 0;
+}
+
+.noticias__titulo {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+}
+
+.noticias__subtitulo {
+    text-align: center;
+    color: var(--color-text-main);
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+.noticias__contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    /* 24px medianil exacto del grid */
+}
+
+.noticias__card {
+    background-color: var(--color-bg-card);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    /* oculta esquinas de imágenes detrás de borderradius */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    width: 18rem;
+    transition: box-shadow 0.2s ease;
+    /* Transición suave */
+}
+
+.noticias__card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.noticias__imagen {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    display: block;
+    object-position: top;
+    /* Ancla el recorte arriba para no cortar cabezas o elementos superiores */
+}
+
+.noticias__contenido {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 15rem;
+}
+
+.noticias__titular {
+    font-size: 1.25rem;
+    color: var(--color-primary);
+}
+
+.noticias__texto {
+    color: var(--color-text-main);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    max-height: 5rem;
+    overflow: hidden;
+}
+
+.noticias__enlace {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+    /* Transición suave */
+
+}
+
+.noticias__enlace:hover {
+    color: var(--color-primary-hover);
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* HR SEPARADOR */
+
+.separador {
+    border: none;
+    /* Elimina el borde tridimensional por defecto del navegador */
+    border-top: 2px solid var(--color-primary);
+    /* Grosor (3px), estilo (dashed) y color */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   SECCIÓN TESTIMONIOS
+   ========================================================================== */
+
+
+.testimonios {
+    padding: 3rem 0;
+    /* border: 1px dotted rgb(125, 125, 125); */
+
+}
+
+.testimonios__contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+
+
+.testimonios__titulo {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--color-primary);
+}
+
+.testimonios__subtitulo {
+    text-align: center;
+    color: var(--color-text-main);
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+/* Tarjeta principal */
+.testimonios__card {
+    width: 18rem;
+    /* Ancho de tarjeta vertical en Desktop */
+    padding: 1.75rem 1.5rem;
+    background-color: #eef1f3;
+    /* Fondo gris claro suave como en la imagen */
+    border-radius: 20px;
+    /* Bordes muy redondeados */
+    border-top: 4px solid var(--color-primary);
+    /* Línea de acento superior */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+    /*Transición suave para transform y box-shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* EFECTO HOVER */
+.testimonios__card:hover {
+    transform: translateY(-8px);
+    /* Desplaza la tarjeta 8px hacia arriba */
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+    /* Aumenta la distancia y la intensidad de la sombra */
+}
+
+
+/* 1. Texto de la cita */
+.testimonios__texto {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #4a5568;
+    line-height: 1.4;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* 2. Bloque del autor (Contenedor horizontal) */
+.testimonios__autor {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* Reparte espacio entre la foto y la info */
+}
+
+/* Foto protegida con min-width */
+.testimonios__imagen {
+    width: 6rem;
+    height: 6rem;
+    min-width: 6rem;
+    /* Evita que Flexbox aplaste el círculo */
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Bloque derecho de texto e icono (Columna centrada) */
+.testimonios__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Centra el icono, nombre y ciudad entre sí */
+    text-align: center;
+    gap: 0.2rem;
+}
+
+/* Icono de bocadillo */
+.testimonios__icono {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    margin-bottom: 0.25rem;
+}
+
+/* Nombre del autor */
+.testimonios__nombre {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #4a5568;
+}
+
+/* Localidad y edad */
+.testimonios__detalles {
+
+    color: #718096;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   SECCIÓN CONTACTO (VERSIÓN DIRECTA PARA CLASE)
+   ========================================================================== */
+
+.contacto {
+    padding: 3rem 0;
+}
+
+.contacto__titulo {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+}
+
+.contacto__subtitulo {
+    text-align: center;
+    color: var(--color-text-main);
+    margin-bottom: 2rem;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* El formulario ocupa el 100% del .container (1224px) */
+.contacto__form {
+    width: 100%;
+    background-color: #4a784a2e;
+    padding: 2.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+    /* Flexbox vertical para apilar las filas */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    /* Separación vertical entre bloques */
+}
+
+/* Fila horizontal: pone los dos elementos en línea */
+.contacto__fila {
+    display: flex;
+    gap: 1.5rem;
+    /* Separación horizontal de 24px entre campos */
+}
+
+/* Indicamos a cada campo de la fila que ocupe el 50% del ancho */
+.contacto__grupo {
+    width: 50%;
+}
+
+/* Bloque individual (Label sobre Input) */
+.contacto__grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    width: 100%;
+}
+
+.contacto__label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+}
+
+.contacto__input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-family: "Montserrat", sans-serif;
+    color: var(--color-text-main);
+    background-color: var(--color-bg-body);
+    border: 1px solid #cccccc;
+    border-radius: 0.4rem;
+    transition: border-color 0.2s ease;
+}
+
+
+/* Alineación del botón */
+.contacto__acciones {
+    display: flex;
+    justify-content: flex-end;
+    /* Empuja el botón a la derecha */
+}
+
+.contacto__btn {
+    padding: 0.85rem 2.5rem;
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse);
+    border: none;
+    border-radius: 0.5rem;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.contacto__btn:hover {
+    background-color: var(--color-primary-hover);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+
+.contacto__input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ESTILOS FOOTER */
+
+
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse);
+    /* Texto blanco para asegurar contraste */
+    padding: 3rem 0;
+    width: 100%;
+}
+
+/* BLOQUE SUPERIOR */
+.footer__superior {
+    display: flex;
+    flex-wrap: wrap;
+    /* evita solapamientos si encogen la ventana */
+    justify-content: space-between;
+    gap: 1.5rem;
+    /* 24px de gap según la rejilla de Figma */
+    margin-bottom: 2rem;
+}
+
+/* Columna 1: Contacto (5 columnas de Figma) */
+.footer__contacto {
+    width: 31rem;
+    /* 496px */
+}
+
+/* Columna 2: Menú (5 columnas de Figma) */
+.footer__menu {
+    width: 31rem;
+    /* 496px */
+}
+
+/* Columna 3: Redes Sociales (Ajuste automático al contenido) */
+.footer__rrss {
+    width: auto;
+    /* Se ajusta como un guante a los iconos */
+}
+
+
+
+
+
+
+
+.footer__titulo {
+    color: var(--color-text-inverse);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.footer__info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer__item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-text-inverse);
+}
+
+.footer__item i {
+    width: 1.5rem;
+    color: var(--color-text-inverse);
+}
+
+.footer__lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer__lista a {
+    color: var(--color-text-inverse);
+    /* #ffffff */
+    text-decoration: none;
+}
+
+.footer__lista a:hover {
+    text-decoration: underline;
+}
+
+.footer__iconos {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer__iconos a {
+    color: var(--color-text-inverse);
+    /* #ffffff */
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.footer__iconos a:hover {
+    opacity: 0.8;
+}
+
+.footer__separador {
+    border: none;
+    height: 1px;
+    background-color: var(--color-text-inverse);
+    /* #ffffff */
+    margin: 1.5rem 0;
+}
+
+.footer__inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--color-text-inverse);
+    /* #ffffff */
+    font-size: 0.9rem;
+}
+
+.footer__legal a {
+    color: var(--color-text-inverse);
+    /* #ffffff */
+    text-decoration: none;
+}
+
+.footer__legal a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -----------------------------------DISEÑO RESPONSIVE----------------------------------- */
+
+
+/* MEDIA QUERY: Cuando la pantalla se hace más pequeña que tu diseño (Tablet/Móvil) */
+@media screen and (max-width: 767px) {
+
+    /* CONTENEDOR PRINCIPAL */
+    .container {
+        /* Añadimos el margen de seguridad para que el contenido no toque los bordes del dispositivo */
+        padding-left: 1rem;
+        padding-right: 1rem;
+        ;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+    /* HEADER  EN MÓVIL */
+
+    /* Neutralizamos los :hover de escritorio en el menú móvil */
+    .menu__link:hover {
+        text-decoration: none;
+        color: var(--color-link);
+    }
+
+    .menu__user-link:hover {
+        background-color: var(--color-bg-body);
+        color: var(--color-primary);
+    }
+
+    /* Feedback táctil al pulsar enlaces e icono de usuario */
+    .menu__link:active {
+        color: var(--color-primary);
+        background-color: rgba(77, 117, 77, 0.1);
+    }
+
+    .menu__user-link:active {
+        background-color: var(--color-primary);
+        color: var(--color-text-inverse);
+        transform: scale(0.95);
+    }
+
+
+
+
+
+
+
+
+
+
+/* MENÚ HAMBURGUESA */
+    /* 1. Mostramos el botón hamburguesa */
+    .menu__hamburguesa {
+        display: block;
+    }
+
+    /* 2. Por defecto, ocultamos la "X" */
+    .menu__icono-cerrar {
+        display: none;
+    }
+
+    /* 3. Preparamos el menú desplegable (oculto al inicio con transición) */
+    .menu__list {
+        display: flex;
+        position: absolute;
+        top: 4.5rem;
+        /* Altura exacta de tu header */
+        left: 0;
+        width: 100%;
+        background-color: var(--color-bg-card);
+        flex-direction: column;
+        padding: 2rem 0;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        gap: 2rem;
+        z-index: 10;
+        /* Asegura que el menú quede por encima del Hero */
+
+        /* Estado inicial cerrado + animación suave */
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+    }
+
+    /* 4. Ampliamos el área táctil de los enlaces y gestionamos estados */
+    .menu__link {
+        font-size: 1.2rem;
+        padding: 0.5rem 2rem;
+    }
+
+    /* Neutralizamos el :hover de escritorio en móvil */
+    .menu__link:hover {
+        text-decoration: none;
+        color: var(--color-link);
+    }
+
+    /* Enlaces del menú móvil al pulsarlos */
+    .menu__link:active {
+        color: var(--color-primary);
+        background-color: rgba(77, 117, 77, 0.1);
+        /* Destello verde suave al tocar la fila */
+    }
+
+    /* 5. ACCIÓN AL HACER CLIC (:checked) */
+
+    /* Muestra la lista de enlaces suavemente */
+    .menu__checkbox:checked ~ .menu__list {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    /* Esconde las 3 rayas */
+    .menu__checkbox:checked ~ .menu__hamburguesa .menu__icono-abrir {
+        display: none;
+    }
+
+    /* Muestra la X */
+    .menu__checkbox:checked ~ .menu__hamburguesa .menu__icono-cerrar {
+        display: block;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* SECCIÓN HERO EN MÓVIL */
+    .hero-right__contenedor {
+        justify-content: center;
+        /* Centramos el bloque en lugar de empujarlo a la derecha */
+    }
+
+    .hero-right__columna {
+        width: 100%;
+        /* Pasa de ocupar el 50% a ocupar todo el ancho disponible */
+    }
+
+    .hero-right__titulo {
+        font-size: 2rem;
+        /* Reducimos ligeramente el título (de 2.5rem a 2rem) para que no desborde en móviles estrechos */
+    }
+
+
+
+    /* Botón CTA del Hero */
+
+    .hero-right__cta:hover {
+        background: var(--color-primary);
+    }
+
+    .hero-right__cta:active {
+        background: var(--color-primary-hover);
+        transform: scale(0.97);
+        /* Sensación física de botón presionado al tocar con el dedo */
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* SECCIÓN NOTICIAS EN MÓVIL */
+    .noticias__titulo {
+        font-size: 1.75rem;
+        /* Ajustamos ligeramente el título de sección para móvil */
+    }
+
+    .noticias__card {
+        width: 100%;
+        border-radius: 2rem;
+        /* Ocupa el 100% del ancho útil de su contenedor padre (respetando el padding de 1rem del .container) */
+    }
+
+    /* Anulamos el :hover de la tarjeta para no dar falsa sensación de botón */
+    .noticias__card:hover {
+        transform: none;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+
+    /* Feedback táctil inmediato al tocar la tarjeta-enlace (:active) */
+    .noticias__card:active {
+        transform: scale(0.98);
+        /* Ligero hundimiento físico */
+        background-color: #f4f7f4;
+        /* Destello verde muy suave de confirmación */
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+        /* La sombra se aplasta al hundirse */
+    }
+
+
+
+    .noticias__contenido {
+        height: auto;
+        /* Liberamos la altura fija para que la tarjeta crezca libremente con el texto */
+        gap: 0.75rem;
+        /* Añadimos separación uniforme entre titular, texto y enlace */
+        padding: 1.25rem 1.5rem;
+        /* Reduce ligeramente el aire superior e inferior */
+    }
+
+    .noticias__texto {
+        max-height: none;
+        /* Permite que se lea el párrafo completo en móvil sin cortes */
+    }
+
+    .noticias__enlace {
+        font-size: 1rem;
+    }
+
+    /* Enlace "Leer más": anulamos :hover y activamos feedback táctil */
+    .noticias__enlace:hover {
+        color: var(--color-primary);
+        text-decoration: none;
+    }
+
+    .noticias__enlace:active {
+        color: var(--color-primary-hover);
+        opacity: 0.7;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* SECCIÓN TESTIMONIOS EN MÓVIL */
+
+
+    .testimonios__contenedor {
+        justify-content: center;
+        /* Centra las tarjetas cuando no ocupan todo el ancho */
+    }
+
+
+
+    .testimonios__titulo {
+        font-size: 1.75rem;
+        /* Mantenemos coherencia visual con el título de Noticias */
+    }
+
+    .testimonios__card {
+        width: 100%;
+        /* Ocupa el 100% del ancho útil de su contenedor padre */
+        max-width: 20rem;
+        /* En móviles medianos/grandes se frena en 320px */
+    }
+
+    /* Anulamos la elevación y sombra extra de :hover en móvil */
+    .testimonios__card:hover {
+        transform: none;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .testimonios__texto {
+        font-size: 1.1rem;
+        /* Suavizamos ligeramente el tamaño de la cita para mejorar la lectura en móvil */
+    }
+
+
+
+    .testimonios__autor {
+        justify-content: center;
+        /* Junta la foto y el texto en el centro */
+        gap: 1.5rem;
+        /* Separación exacta y controlada entre ambos */
+    }
+
+    .testimonios__info {
+        text-align: left;
+        /* Alinea el nombre, ciudad y edad a la izquierda junto a la foto */
+    }
+
+
+    .testimonios__imagen {
+        width: 8rem;
+        height: 8rem;
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* =========================================================
+   VARIANTE DE TARJETA DE TESTIMONIO (--b): FONDO CON LÁMINA
+   ========================================================= */
+
+    .testimonios__card--b {
+        /* 1. Lámina verde corporativo al 85% de opacidad + imagen de fondo */
+        background-image:
+            linear-gradient(rgba(74, 119, 60, 0.207), rgba(74, 119, 60, 0.972)),
+            url("img/testimonio1.png");
+        /* Ajusta la ruta a tu imagen si es necesario */
+        background-size: cover;
+        background-position: top center;
+        /* Mantiene la cara arriba sin cortarla */
+        color: #ffffff;
+        height: 26rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        border: none;
+        gap: 0.5rem;
+        /* Controla la distancia vertical exacta entre la cita y los datos */
+    }
+
+    /* 2. Ocultamos la imagen circular del flujo normal */
+    .testimonios__icono--b,
+    .testimonios__imagen--b {
+        display: none;
+    }
+
+    /* 3. Mantenemos el orden natural: Cita arriba y datos abajo */
+    .testimonios__texto--b {
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #ffffff;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+        /* Sombra sutil para mejorar la lectura */
+        margin: 0;
+        /* Elimina el margin-bottom: 1.5rem de .testimonios__texto y el margen del blockquote */
+    }
+
+    .testimonios__autor--b {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .testimonios__info--b {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        /* Fuerza la fila horizontal frente al column de las tarjetas normales */
+        justify-content: center;
+        /* Centra el conjunto en la tarjeta */
+        gap: 1.2rem;
+
+    }
+
+    /* Ajustamos colores del icono, nombre y detalles para que lean bien en blanco */
+
+    .testimonios__nombre--b {
+        color: #ffffff;
+        font-size: 1.1rem;
+        margin: 0;
+        font-weight: 700;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+        /* Sombra en la línea de autoría */
+    }
+
+    .testimonios__detalles--b {
+        color: #ffffff;
+        font-size: 1.1rem;
+        margin: 0;
+        font-weight: 500;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+        /* Sombra en la línea de autoría */
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /*  SECCIÓN CONTACTO EN MÓVIL */
+    .contacto__titulo {
+        font-size: 1.75rem;
+        /* Coherencia con los títulos de Noticias y Testimonios */
+    }
+
+    .contacto__form {
+        padding: 1.5rem;
+        /* Reduce el padding de 2.5rem para ganar ancho útil */
+        gap: 1.25rem;
+    }
+
+    /* Apilamos Nombre y Correo electrónico en columna */
+    .contacto__fila {
+        flex-direction: column;
+        gap: 1.25rem;
+    }
+
+    /* Botón a ancho completo para facilitar la pulsación con el pulgar */
+    .contacto__btn {
+        width: 100%;
+        min-height: 3rem;
+    }
+
+    /* Botón Enviar del formulario de Contacto */
+    .contacto__btn:hover {
+        background-color: var(--color-primary);
+        /* Mantiene el color normal en reposo */
+    }
+
+    .contacto__btn:active {
+        background-color: var(--color-primary-hover);
+        /* Oscurece solo mientras se pulsa */
+        transform: scale(0.98);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* ==========================================================================
+       SECCIÓN FOOTER EN MÓVIL
+       ========================================================================== */
+    .footer {
+        padding: 2.5rem 0;
+    }
+
+    /* Apilamos las 3 columnas en vertical */
+    .footer__superior {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    /* Liberamos los 31rem fijos de desktop para evitar scroll horizontal */
+    .footer__contacto,
+    .footer__menu,
+    .footer__rrss {
+        width: 100%;
+    }
+
+    /* Ampliamos el área táctil de los enlaces del pie */
+    .footer__lista {
+        gap: 0.25rem;
+    }
+
+    .footer__lista a {
+        display: inline-block;
+        padding: 0.4rem 0;
+    }
+
+    .footer__lista a:hover,
+    .footer__legal a:hover {
+        text-decoration: none;
+    }
+
+
+
+    /* Iconos de redes sociales más cómodos al tacto */
+    .footer__iconos {
+        gap: 1.5rem;
+    }
+
+    .footer__iconos a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 3rem;
+        /* 48px exactos */
+        height: 3rem;
+        /* 48px exactos */
+        font-size: 1.5rem;
+        /* Tamaño visual equilibrado (24px) */
+    }
+
+    .footer__iconos a:hover {
+        opacity: 1;
+    }
+
+    .footer__iconos a:active {
+        opacity: 0.7;
+        transform: scale(0.92);
+    }
+
+
+    /* Apilamos copyright y política de privacidad en columna */
+    .footer__inferior {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .footer__legal a {
+        display: inline-block;
+        padding: 0.4rem 0;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* FIN DE MEDIA-QUERIES */
+}

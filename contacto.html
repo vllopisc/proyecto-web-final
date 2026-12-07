@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- Google fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Enlace a la biblioteca Font Awesome (CDNJS) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+    <!-- Hoja de estilo -->
+
+    <link rel="stylesheet" href="contacto.css">
+
+    <title>Ejemplo ONG</title>
+</head>
+
+<body>
+
+
+    <!-- MAIN -->
+    <main>
+
+<!-- SECCIÓN CONTACTO -->
+<section class="contacto container">
+    <h2 class="contacto__titulo">CONTÁCTANOS</h2>
+    <p class="contacto__subtitulo">¿Tienes alguna duda o quieres colaborar con nuestra ONG? Escríbenos.</p>
+
+    <form action="#" method="POST" class="contacto__form">
+        
+        <!-- Fila horizontal para poner 2 campos al 50% -->
+        <div class="contacto__fila">
+            <div class="contacto__grupo">
+                <label for="nombre" class="contacto__label">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" class="contacto__input" placeholder="Ej. Ana García" required>
+            </div>
+
+            <div class="contacto__grupo">
+                <label for="email" class="contacto__label">Correo electrónico</label>
+                <input type="email" id="email" name="email" class="contacto__input" placeholder="ana@ejemplo.com" required>
+            </div>
+        </div>
+
+        <!-- Campo Mensaje a ancho completo -->
+        <div class="contacto__grupo">
+            <label for="mensaje" class="contacto__label">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" class="contacto__input contacto__input--textarea" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+        </div>
+
+        <!-- Botón de envío alineado a la derecha -->
+        <div class="contacto__acciones">
+            <button type="submit" class="contacto__btn">Enviar mensaje</button>
+        </div>
+    </form>
+</section>
+
+    </main>
+
+
+
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 2.12: Listas en CSS - ONG Verde</title>
+    <link rel="stylesheet" href="212listas.css">
+</head>
+
+<body>
+
+    <!-- CABECERA DE LA PÁGINA -->
+    <header class="cabecera">
+        <h1>2.12: Listas en CSS</h1>
+        <p>Tipos de marcadores en listas desordenadas y ordenadas, y eliminación de viñetas para menús y footers.</p>
+    </header>
+
+    <main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 1: LISTAS DESORDENADAS (<ul>) Y LIST-STYLE-TYPE -->
+        <section class="seccion">
+            <h2>1. Estilos de marcador en listas desordenadas (&lt;ul&gt;)</h2>
+            <p>La propiedad <code>list-style-type</code> permite modificar la forma gráfica de las viñetas:</p>
+
+            <article class="caja-ejemplo">
+                <h3>A. Viñeta tipo disc (Por defecto)</h3>
+                <ul class="lista-disc">
+                    <li>Protección de bosques nativos</li>
+                    <li>Campañas de reforestación urbana</li>
+                </ul>
+            </article>
+
+            <article class="caja-ejemplo">
+                <h3>B. Viñeta tipo circle</h3>
+                <ul class="lista-circle">
+                    <li>Talleres de reciclaje en colegios</li>
+                    <li>Charlas sobre sostenibilidad</li>
+                </ul>
+            </article>
+
+            <article class="caja-ejemplo">
+                <h3>C. Viñeta tipo square (Ejemplo: ul.requisitos)</h3>
+                <ul class="requisitos">
+                    <li>Ser mayor de 18 años o contar con autorización</li>
+                    <li>Disponibilidad de 4 horas semanales</li>
+                    <li>Compromiso con el medio ambiente</li>
+                </ul>
+            </article>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 2: LISTAS ORDENADAS (<ol>) Y LIST-STYLE-TYPE -->
+        <section class="seccion">
+            <h2>2. Estilos de marcador en listas ordenadas (&lt;ol&gt;)</h2>
+            <p>Control de los sistemas numéricos y alfabéticos para procesos o listas de pasos:</p>
+
+            <article class="caja-ejemplo">
+                <h3>A. Numeración decimal (Por defecto)</h3>
+                <ol class="lista-decimal">
+                    <li>Inscripción en el formulario web</li>
+                    <li>Entrevista inicial</li>
+                </ol>
+            </article>
+
+            <article class="caja-ejemplo">
+                <h3>B. Letras minúsculas y mayúsculas (lower-alpha / upper-alpha)</h3>
+                <ol class="lista-lower-alpha">
+                    <li>Fase de formación previa</li>
+                    <li>Asignación de grupo de trabajo</li>
+                </ol>
+                <br>
+                <ol class="lista-upper-alpha">
+                    <li>Bloque teórico ambiental</li>
+                    <li>Bloque práctico de campo</li>
+                </ol>
+            </article>
+
+            <article class="caja-ejemplo">
+                <h3>C. Números romanos (upper-roman)</h3>
+                <ol class="lista-upper-roman">
+                    <li>Memoria de sostenibilidad 2024</li>
+                    <li>Objetivos para el quinquenio 2025-2030</li>
+                </ol>
+            </article>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 3: ELIMINAR VIÑETAS (LIST-STYLE: NONE) PARA COMPONENTES -->
+        <section class="seccion">
+            <h2>3. Eliminar viñetas o números (list-style: none)</h2>
+            <p>Esencial para utilizar la estructura semántica de lista en componentes de navegación o pie de página:</p>
+
+            <!-- Menú de navegación horizontal usando <ul> -->
+            <article class="caja-ejemplo">
+                <h3>A. Menú de navegación (.menu__list)</h3>
+                <nav>
+                    <ul class="menu__list">
+                        <li class="menu__item"><a href="#" class="menu__enlace">Inicio</a></li>
+                        <li class="menu__item"><a href="#" class="menu__enlace">Proyectos</a></li>
+                        <li class="menu__item"><a href="#" class="menu__enlace">Voluntariado</a></li>
+                        <li class="menu__item"><a href="#" class="menu__enlace">Contacto</a></li>
+                    </ul>
+                </nav>
+                <br>
+                <p>Antiguamente, cuando no existía Flexbox, los maquetadores tenían que convertir los < li > en inline-block para ponerlos en horizontal, sufriendo los espacios en blanco del HTML y ajustando márgenes a mano. Para este ejemplo utilizaremos inline-block ya que aun no hemos visto Flexbox.</p>
+            </article>
+
+            <!-- Lista del pie de página usando <ul> -->
+            <article class="caja-ejemplo">
+                <h3>B. Enlaces del pie de página (.footer__lista)</h3>
+                <footer class="footer-demo">
+                    <ul class="footer__lista">
+                        <li><a href="#">Política de privacidad</a></li>
+                        <li><a href="#">Términos y condiciones</a></li>
+                        <li><a href="#">Preguntas frecuentes</a></li>
+                    </ul>
+                </footer>
+            </article>
+
+        </section>
+
+
+
+
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    </main>
+
+</body>
+
+</html>

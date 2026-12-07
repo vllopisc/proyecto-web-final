@@ -1,0 +1,483 @@
+/* ==========================================================================
+  2.14: UNIDADES DE MEDIDA EN CSS
+   
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. BASE USANDO REM (Configuración inicial recomendada)
+   -------------------------------------------------------------------------- */
+
+/* Base oficial para el cálculo de rem (1rem = 16px) */
+html {
+    font-size: 16px; 
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #333333;
+    background-color: #eeeeee;
+    font-size: 1rem; /* 16px */
+    line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   2. ESCALA TIPOGRÁFICA EN REM
+   -------------------------------------------------------------------------- */
+
+h1 { font-size: 2rem; }      /* 32px (2 * 16px) */
+h2 { font-size: 1.75rem; }   /* 28px (1.75 * 16px) */
+h3 { font-size: 1.5rem; }    /* 24px (1.5 * 16px) */
+h4 { font-size: 1.25rem; }   /* 20px (1.25 * 16px) */
+h5 { font-size: 1.125rem; }  /* 18px (1.125 * 16px) */
+h6 { font-size: 1rem; }      /* 16px (1 * 16px) */
+p, body { font-size: 1rem; } /* 16px */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   3. ESTRUCTURA Y MAQUETACIÓN FLUIDA (%, vh y rem)
+   -------------------------------------------------------------------------- */
+
+/* Uso de vh (Viewport Height) para fijar una altura mínima en la cabecera */
+.portada-hero {
+    background-color: #3f663f;
+    color: #ffffff;
+    padding: 2rem;               /* 32px */
+    min-height: 25vh;            /* Ocupa el 25% de la altura visible de la pantalla */
+    border-bottom: 0.25rem solid #2a472a; /* 4px con rem */
+}
+
+.portada-hero h1 {
+    margin-bottom: 0.5rem;       /* 8px */
+}
+
+/* Uso de porcentaje (%) y limite en rem para contenedores fluidos */
+.contenedor-principal {
+    width: 90%;                  /* Ocupa el 90% de la pantalla en móviles */
+    max-width: 50rem;            /* Máximo 800px (50 * 16px) en pantallas grandes */
+    margin: 1.5rem auto;         /* Centrado horizontal */
+}
+
+.seccion {
+    background-color: #ffffff;
+    padding: 1.25rem;            /* 20px */
+    margin-bottom: 1.5rem;       /* 24px */
+    border: 1px solid #cccccc;   /* Uso de px para bordes fijos */
+}
+
+.seccion h2 {
+    color: #3f663f;
+    margin-bottom: 0.75rem;      /* 12px */
+}
+
+.seccion p {
+    margin-bottom: 0.75rem;      /* 12px */
+}
+
+.caja-ejemplo {
+    background-color: #f9f9f9;
+    padding: 1rem;               /* 16px */
+    border: 1px solid #e0e0e0;   /* Uso de px para bordes finos */
+    margin-bottom: 1rem;         /* 16px */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   4. DEMOSTRACIÓN DE UNIDADES ABSOLUTAS (PX)
+   -------------------------------------------------------------------------- */
+
+.tarjeta-borde-px {
+    background-color: #ffffff;
+    padding: 1rem;               /* Espaciado en rem */
+    border: 1px solid #3f663f;   /* Uso recomendado de px: línea fija de 1px */
+    border-radius: 4px;          /* Los bordes redondeados pequeños suelen usar px */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   5. DEMOSTRACIÓN DE LA UNIDAD EM EN COMPONENTES
+   -------------------------------------------------------------------------- */
+
+/* Relleno (padding) en em: escala automáticamente según el font-size de este botón */
+.boton-em {
+    background-color: #3f663f;
+    color: #ffffff;
+    border: none;
+    padding: 0.5em 1em;          /* Relleno proporcional a la fuente del botón */
+    border-radius: 0.25em;       /* Redondeado proporcional */
+    cursor: pointer;
+    margin-right: 0.5rem;
+    transition: background-color 0.2s ease;
+}
+
+.boton-em:hover {
+    background-color: #2a472a;
+}
+
+/* Aplicación de font-size en rem a cada variante del botón */
+.boton-normal {
+    font-size: 1rem;             /* Padding resultante: 8px (0.5em) 16px (1em) */
+}
+
+.boton-grande {
+    font-size: 1.5rem;           /* Padding resultante: 12px (0.5em) 24px (1em) */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   6. DEMOSTRACIÓN DE PORCENTAJE (%)
+   -------------------------------------------------------------------------- */
+
+.caja-porcentaje {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 1rem;
+    width: 80%;                  /* Ocupa el 80% de su contenedor padre (.caja-ejemplo) */
+    border-left: 0.25rem solid #3f663f;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   7. UNIDADES DEL VIEWPORT (VW / VH)
+   ========================================================================== */
+
+/* 1. Uso de vh: Bloque Hero con altura adaptable al 50% de la ventana */
+.portada-hero-pantalla {
+    background-color: #3f663f;
+    color: #ffffff;
+    min-height: 50vh;          /* Ocupa el 50% de la altura visible del navegador */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.contenido-hero h3 {
+    font-size: 1.75rem;        /* 28px */
+    margin-bottom: 0.5rem;
+}
+
+.contenido-hero p {
+    font-size: 1rem;
+}

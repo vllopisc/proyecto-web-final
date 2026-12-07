@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 2.9: Propiedades de Fondo (Background) - ONG Verde</title>
+    <link rel="stylesheet" href="29background.css">
+</head>
+
+<body>
+
+
+
+
+
+
+
+
+
+    <!-- CABECERA PRINCIPAL (Ejemplo de background-color) -->
+    <header class="cabecera">
+        <h1>2.9: Propiedades de Fondo</h1>
+        <p>Ejemplos prácticos de colores, imágenes, repetición, ajuste y efecto parallax.</p>
+    </header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <main>
+
+        <!-- BLOQUE 1: BACKGROUND-COLOR -->
+        <section class="seccion">
+            <h2>1. Color de Fondo (background-color)</h2>
+            <p>Aplica un color plano a la caja utilizando notación Hexadecimal o RGB.</p>
+
+            <div class="caja-fondo-gris">
+                <p>Caja con <code>background-color: #f9f9f9;</code> (Gris claro para tarjetas destacadas).</p>
+            </div>
+
+            <div class="caja-fondo-alerta">
+                <p>Caja con <code>background-color: #fff3e0;</code> (Fondo suave para avisos o llamadas de atención).
+                </p>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 2: BACKGROUND-IMAGE Y BACKGROUND-REPEAT -->
+        <section class="seccion">
+            <h2>2. Imagen de fondo y Repetición (background-image y background-repeat)</h2>
+            <p>Por defecto, las imágenes de fondo se repiten en mosaico (eje X e Y) si no se especifica
+                <code>background-repeat</code>.</p>
+
+            <!-- Ejemplo con no-repeat (El estándar en maquetación moderna) -->
+            <div class="tarjeta-imagen sin-repeticion">
+                <h3>Tarjeta con fondo sin repetir</h3>
+                <p>Aplica <code>background-image: url('img/noticia01.png');</code> y
+                    <code>background-repeat: no-repeat;</code>.</p>
+            </div>
+
+            <!-- Muestrario de repetición en ejes -->
+            <h3>Comportamiento de repetición:</h3>
+
+            <div class="caja-muestra repeticion-x">
+                <code>background-repeat: repeat-x;</code> (Se repite solo horizontalmente).
+            </div>
+
+            <div class="caja-muestra repeticion-y">
+                <code>background-repeat: repeat-y;</code> (Se repite solo verticalmente).
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 3: BACKGROUND-POSITION Y BACKGROUND-SIZE (HERO SECTION) -->
+        <section class="seccion">
+            <h2>3. Posición y Escalado (background-position y background-size)</h2>
+            <p>Combinación imprescindible para maquetar la sección Héroe (*Hero*) de forma profesional.</p>
+
+            <!-- Bloque Héroe con ajuste cover -->
+            <div class="hero-ejemplo">
+                <div class="hero-ejemplo__contenido">
+                    <h2>Sección Héroe ONG</h2>
+                    <p>Usa <code>background-size: cover;</code> y <code>background-position: center center;</code> para
+                        cubrir todo el contenedor sin deformarse.</p>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 4: BACKGROUND-ATTACHMENT (EFECTO PARALLAX) -->
+        <section class="seccion">
+            <h2>4. Fijación del fondo (background-attachment)</h2>
+            <p>Determina si la imagen se desplaza al hacer scroll o permanece fija en la ventana gráfica.</p>
+
+            <!-- Ejemplo con scroll (comportamiento normal) -->
+            <div class="bloque-fijo fondo-scroll">
+                <h3>Fondo Estándar (scroll)</h3>
+                <p>La imagen sube y baja junto con el resto del texto al hacer desplazamiento.</p>
+            </div>
+
+            <!-- Ejemplo con fixed (Efecto Parallax) -->
+            <div class="bloque-fijo fondo-fixed">
+                <h3>Fondo Fijo (fixed / Parallax)</h3>
+                <p>La imagen se queda anclada al fondo de la pantalla mientras la caja se desplaza por encima.</p>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+    </main>
+
+</body>
+
+</html>

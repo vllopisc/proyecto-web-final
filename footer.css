@@ -1,0 +1,440 @@
+:root {
+    --color-primary: #4D754D;
+    /* Verde principal */
+    --color-primary-hover: #345134;
+    /* Verde oscuro para :hover */
+    --color-secondary: #9c9c9c;
+    /* Gris secundario */
+    --color-bg-body: #eeeeee;
+    /* Fondo general de la web (evita blanco puro) */
+    --color-bg-card: #ffffff;
+    /* Blanco para tarjetas (destaca sobre el body) */
+    --color-text-main: #333333;
+    /* Gris antracita para el cuerpo (evita negro puro) */
+    --color-text-inverse: #ffffff;
+    /* Texto blanco sobre fondos oscuros */
+    --color-link: #595959;
+    --color-link-hover: #000000;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    /* Base 1rem = 16px */
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: var(--color-text-main);
+    font-size: 1rem;
+    line-height: 1.5;
+    background-color: var(--color-bg-body);
+}
+
+/* DEFINIMOS ANCHO DE LOS CONTENENDORES */
+.container {
+    width: 100%;
+    max-width: 1224px;
+    margin: 0 auto;
+    /* overflow: hidden; */
+    /* border: 1px dotted rgb(125, 125, 125); */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ESTILOS FOOTER */
+
+
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse);
+    /* Texto blanco para asegurar contraste */
+    padding: 3rem 0;
+    width: 100%;
+}
+
+/* BLOQUE SUPERIOR */
+.footer__superior {
+    display: flex;
+    flex-wrap: wrap;       /* evita solapamientos si encogen la ventana */
+    justify-content: space-between;
+    gap: 1.5rem;            /* 24px de gap según la rejilla de Figma */
+    margin-bottom: 2rem;
+}
+
+/* Columna 1: Contacto (5 columnas de Figma) */
+.footer__contacto {
+    width: 31rem;          /* 496px */
+}
+
+/* Columna 2: Menú (5 columnas de Figma) */
+.footer__menu {
+    width: 31rem;          /* 496px */
+}
+
+/* Columna 3: Redes Sociales (Ajuste automático al contenido) */
+.footer__rrss {
+    width: auto;           /* Se ajusta como un guante a los iconos */
+}
+
+
+
+
+
+
+
+.footer__titulo {
+    color: var(--color-text-inverse);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.footer__info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer__item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-text-inverse);
+}
+
+.footer__item i {
+    width: 1.5rem;
+    color: var(--color-text-inverse);
+}
+
+.footer__lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer__lista a {
+    color: var(--color-bg-body);
+    text-decoration: none;
+}
+
+.footer__lista a:hover {
+    text-decoration: underline;
+}
+
+.footer__iconos {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer__iconos a {
+    color: var(--color-bg-body);
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.footer__iconos a:hover {
+    opacity: 0.8;
+}
+
+.footer__separador {
+    border: none;
+    height: 2px;
+    background-color: var(--color-bg-body);
+    margin: 1.5rem 0;
+}
+
+.footer__inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--color-bg-body);
+    font-size: 0.9rem;
+}
+
+.footer__legal a {
+    color: var(--color-bg-body);
+    text-decoration: none;
+}
+
+.footer__legal a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+/* ==========================================================================
+   FOOTER OPCIÓN B (.footer-b)
+   ========================================================================== */
+
+.footer-b {
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse);
+    padding: 3.5rem 0 2rem 0;
+    width: 100%;
+}
+
+/* 1. FRANJA SUPERIOR */
+.footer-b__cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.footer-b__logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-text-inverse);
+}
+
+.footer-b__slogan {
+    font-size: 0.95rem;
+    opacity: 0.8;
+}
+
+.footer-b__rrss {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-b__rrss-texto {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.footer-b__iconos {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.footer-b__iconos a {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    color: var(--color-text-inverse);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-b__iconos a:hover {
+    background-color: var(--color-primary);
+    transform: translateY(-3px);
+}
+
+/* SEPARADORES HORIZONTALES */
+.footer-b__separador {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.15);
+    margin: 2rem 0;
+}
+
+/* 2. CUERPO PRINCIPAL (Alineado superior en el mismo eje horizontal) */
+.footer-b__cuerpo {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;             /* Gap de 24px en Figma */
+    align-items: flex-start;  /* Alineación al techo para alinear los títulos */
+}
+
+/* Columna Menú: 7 columnas de Figma (704px = 44rem) */
+.footer-b__menu {
+    width: 44rem;
+}
+
+/* Títulos reutilizados para garantizar altura e interlineado idéntico */
+.footer-b__titulo {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    color: var(--color-text-inverse);
+}
+
+.footer-b__lista {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+}
+
+.footer-b__item-menu {
+    width: 18rem;
+}
+
+.footer-b__lista a {
+    color: var(--color-text-inverse);
+    text-decoration: none;
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+}
+
+.footer-b__lista a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* Columna Contacto: 5 columnas de Figma (496px = 31rem) */
+.footer-b__contacto {
+    width: 31rem;
+}
+
+.footer-b__info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.footer-b__item-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+.footer-b__item-info i {
+    width: 1.25rem;
+    text-align: center;
+    color: var(--color-text-inverse);
+}
+
+/* 3. FRANJA INFERIOR */
+.footer-b__inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.footer-b__legal a {
+    color: var(--color-text-inverse);
+    text-decoration: none;
+}
+
+.footer-b__legal a:hover {
+    text-decoration: underline;
+}

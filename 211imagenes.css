@@ -1,0 +1,393 @@
+/* ==========================================================================
+   2.11: IMÁGENES EN CSS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   RESET GLOBAL Y ESTILOS BASE 
+   -------------------------------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #333333;
+    background-color: #eeeeee;
+    padding: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cabecera {
+    background-color: #3f663f;
+    color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-bottom: 4px solid #2a472a;
+}
+
+.cabecera h1 {
+    margin-bottom: 8px;
+}
+
+.seccion {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 24px;
+    border: 1px solid #cccccc;
+}
+
+.seccion h2 {
+    color: #3f663f;
+    margin-bottom: 12px;
+}
+
+.seccion h3 {
+    color: #3f663f;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.seccion p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.caja-demo {
+    background-color: #f9f9f9;
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   1. NATURALEZA DE <img> Y CENTRADO HORIZONTAL
+   ========================================================================== */
+
+.imagen-centrada {
+    display: block;  /* 1. Muta a bloque para eliminar el espacio fantasma y permitir margin auto */
+    width: 60%;      /* 2. Ancho obligatorio menor que el contenedor */
+    margin: 0 auto;  /* 3. Centra la imagen horizontalmente */
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   2. IMÁGENES ADAPTATIVAS O RESPONSIVAS
+   ========================================================================== */
+
+.contenedor-restringido {
+    max-width: 300px; /* Simula un teléfono móvil o columna estrecha */
+    background-color: #f9f9f9;
+    padding: 12px;
+    border: 1px dashed #3f663f;
+}
+
+.imagen-responsiva {
+    max-width: 100%; /* La imagen nunca medirá más que su contenedor */
+    height: auto;    /* La altura se calcula proporcionalmente */
+    display: block;  /* Elimina el espacio inferior no deseado (baseline gap) */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   3. CONTROL DE PROPORCIÓN Y ESCALADO (OBJECT-FIT)
+   ========================================================================== */
+
+.tarjeta-noticia {
+    display: inline-block; /* Coloca dos tarjetas lado a lado sin usar flexbox */
+    width: 46%;
+    vertical-align: top;
+    background-color: #f9f9f9;
+    border: 1px solid #cccccc;
+    padding: 12px;
+    margin-right: 2%;
+    margin-bottom: 12px;
+}
+
+.tarjeta__imagen {
+    width: 100%;
+    height: 200px; /* Alto fijo forzado */
+    margin-bottom: 8px;
+}
+
+/* Valor por defecto: estira o aplasta la imagen */
+.tarjeta__imagen--fill {
+    object-fit: fill; 
+}
+
+/* Recomendado: cubre el contenedor sin deformar la foto */
+.tarjeta__imagen--cover {
+    object-fit: cover; 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   4. CONTROL DEL PUNTO DE ENCUADRE (OBJECT-POSITION)
+   ========================================================================== */
+
+.bloque-avatar {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+    margin-bottom: 16px;
+}
+
+/* Ejemplo A: Uso de palabras clave (top center) */
+.avatar__foto {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: top center; /* Prioriza el encuadre de la parte superior (rostro) */
+    border-radius: 50%;
+    border: 2px solid #3f663f;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Ejemplo B: Ajuste fino con unidades fijas (10px 20px) */
+.avatar__foto--ajustada {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    /* Desplaza la foto 10px desde la izquierda y 20px hacia abajo desde la parte superior */
+    object-position: 10px 20px; 
+    border-radius: 50%;
+    border: 2px solid #e65100;
+    display: block;
+    margin-bottom: 8px;
+}
+
+
+/* Ejemplo C: Ajuste desplazamiento negativo y tamaño. */
+.avatar__foto--ajustada2 {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: 0px -20px; 
+    border-radius: 50%;
+    border: 2px solid #080ce7;
+    display: block;
+    margin-bottom: 8px;
+}
+
+

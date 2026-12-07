@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.15: CSS Flexbox</title>
+    <link rel="stylesheet" href="215flexbox.css">
+</head>
+
+<body>
+
+    <!-- CABECERA DE LA PÁGINA -->
+    <header class="cabecera">
+        <h1>2.15: CSS Flexbox</h1>
+        <p>Demostración práctica de las propiedades del Contenedor Flex (Flex Container).</p>
+    </header>
+
+    <main class="contenedor-principal">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 1. ACTIVAR EL CONTEXTO FLEX (display: flex vs inline-flex) -->
+        <section class="seccion">
+            <h2>1. Activar el contexto Flex: <code>display</code></h2>
+            
+            <p><strong>display: flex (bloque, ocupa el 100% del ancho):</strong></p>
+            <div class="contenedor-demo display-flex">
+                <div class="item">Item 1</div>
+                <div class="item">Item 2</div>
+                <div class="item">Item 3</div>
+            </div>
+
+            <p><strong>display: inline-flex (en línea, ocupa solo lo que miden sus hijos):</strong></p>
+            <div class="contenedor-demo display-inline-flex">
+                <div class="item">Item 1</div>
+                <div class="item">Item 2</div>
+                <div class="item">Item 3</div>
+            </div>
+            <span>← Texto o elemento vecino al contenedor inline-flex</span>
+        </section>
+
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 2. DIRECCIÓN DEL EJE PRINCIPAL (flex-direction: column) -->
+        <section class="seccion">
+            <h2>2. Dirección del Eje Principal: <code>flex-direction: column</code></h2>
+            <p>Alinea los elementos en vertical, de arriba a abajo (el Eje Principal pasa a ser vertical).</p>
+            
+            <div class="contenedor-demo dir-column">
+                <div class="item">Causa 1</div>
+                <div class="item">Causa 2</div>
+                <div class="item">Causa 3</div>
+            </div>
+        </section>
+
+
+
+
+        
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 3. CONTROL DEL SALTO DE LÍNEA (flex-wrap: wrap) -->
+        <section class="seccion">
+            <h2>3. Salto de línea: <code>flex-wrap: wrap</code></h2>
+            <p>Permite que los elementos salten a una nueva línea hacia abajo cuando no caben en la primera fila.</p>
+            
+            <div class="contenedor-demo wrap-wrap">
+                <div class="item item-ancho">Voluntario 1</div>
+                <div class="item item-ancho">Voluntario 2</div>
+                <div class="item item-ancho">Voluntario 3</div>
+                <div class="item item-ancho">Voluntario 4</div>
+                <div class="item item-ancho">Voluntario 5</div>
+                <div class="item item-ancho">Voluntario 1</div>
+                <div class="item item-ancho">Voluntario 2</div>
+                <div class="item item-ancho">Voluntario 3</div>
+                <div class="item item-ancho">Voluntario 4</div>
+                <div class="item item-ancho">Voluntario 5</div>
+            </div>
+        </section>
+
+
+        
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 4. ALINEACIÓN EN EL EJE PRINCIPAL (justify-content) -->
+        <section class="seccion">
+            <h2>4. Alineación en el Eje Principal: <code>justify-content</code></h2>
+
+            <p><code>justify-content: center</code></p>
+            <div class="contenedor-demo justify-center">
+                <div class="item">1</div>
+                <div class="item">2</div>
+                <div class="item">3</div>
+            </div>
+
+            <p><code>justify-content: space-around</code></p>
+            <div class="contenedor-demo justify-space-around">
+                <div class="item">1</div>
+                <div class="item">2</div>
+                <div class="item">3</div>
+            </div>
+
+            <p><code>justify-content: space-between</code> (Ideal para barras de navegación)</p>
+            <div class="contenedor-demo justify-space-between">
+                <div class="item">Logo ONG</div>
+                <div class="item">Proyectos</div>
+                <div class="item">Contacto</div>
+            </div>
+
+            <p><code>justify-content: space-evenly</code></p>
+            <div class="contenedor-demo justify-space-evenly">
+                <div class="item">1</div>
+                <div class="item">2</div>
+                <div class="item">3</div>
+            </div>
+
+            <p><code>justify-content: flex-end</code></p>
+            <div class="contenedor-demo justify-flex-end">
+                <div class="item">1</div>
+                <div class="item">2</div>
+                <div class="item">3</div>
+            </div>
+        </section>
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 5. ALINEACIÓN EN EL EJE CRUZADO (align-items) -->
+        <section class="seccion">
+            <h2>5. Alineación en el Eje Cruzado: <code>align-items</code></h2>
+
+            <p><code>align-items: center</code> (Centrado vertical dentro del contenedor con alto fijo)</p>
+            <div class="contenedor-demo alto-fijo align-center">
+                <div class="item">1</div>
+                <div class="item">2</div>
+                <div class="item">3</div>
+            </div>
+
+            <p><code>align-items: flex-end</code> (Alineado a la parte inferior)</p>
+            <div class="contenedor-demo alto-fijo align-flex-end">
+                <div class="item">1</div>
+                <div class="item">2</div>
+                <div class="item">3</div>
+            </div>
+        </section>
+
+
+        
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 6. EL CENTRADO PERFECTO (True Centering) -->
+        <section class="seccion">
+            <h2>6. El "Centrado Perfecto" en CSS (True Centering)</h2>
+            <p>Combinación de <code>justify-content: center</code> y <code>align-items: center</code> con altura definida.</p>
+
+            <!-- Estructura exacta de los apuntes -->
+            <div class="tarjeta-hero">
+                <div class="mensaje">
+                    <h2>Centrado Absoluto</h2>
+                </div>
+            </div>
+        </section>
+
+
+        
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 7. ALINEACIÓN DE MÚLTIPLES LÍNEAS (align-content) -->
+        <section class="seccion">
+            <h2>7. Alineación de múltiples líneas: <code>align-content</code></h2>
+            <p>⚠️ Requiere obligatoriamente <code>flex-wrap: wrap</code> y espacio vertical libre (altura definida).</p>
+
+            <p><code>align-content: center</code> (Empaqueta todas las filas en el centro vertical)</p>
+            <div class="contenedor-demo alto-multilinea align-content-center">
+                <div class="item item-fijo">1</div>
+                <div class="item item-fijo">2</div>
+                <div class="item item-fijo">3</div>
+                <div class="item item-fijo">4</div>
+                <div class="item item-fijo">5</div>
+                <div class="item item-fijo">6</div>
+                <div class="item item-fijo">7</div>
+                <div class="item item-fijo">8</div>
+                <div class="item item-fijo">9</div>
+            </div>
+
+            <p><code>align-content: space-evenly</code> (Reparte el espacio vertical idénticamente entre filas)</p>
+            <div class="contenedor-demo alto-multilinea align-content-space-evenly">
+                <div class="item item-fijo">1</div>
+                <div class="item item-fijo">2</div>
+                <div class="item item-fijo">3</div>
+                <div class="item item-fijo">4</div>
+                <div class="item item-fijo">5</div>
+                <div class="item item-fijo">6</div>
+                <div class="item item-fijo">7</div>
+                <div class="item item-fijo">8</div>
+                <div class="item item-fijo">9</div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lección 2.11: Imágenes en CSS - ONG Verde</title>
+    <link rel="stylesheet" href="211imagenes.css">
+</head>
+
+<body>
+
+    <!-- CABECERA DE LA PÁGINA -->
+    <header class="cabecera">
+        <h1>2.11: Imágenes en CSS</h1>
+        <p>Demostración práctica de comportamiento inline, centrado, responsividad, object-fit y object-position.</p>
+    </header>
+
+    <main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 1: NATURALEZA DE <img> Y CENTRADO HORIZONTAL -->
+        <section class="seccion">
+            <h2>1. Naturaleza de &lt;img&gt; y Centrado Horizontal</h2>
+            <p>
+                Por defecto, <code>&lt;img&gt;</code> es un elemento <strong>en línea (inline)</strong> que reserva un "espacio fantasma" inferior de 3-4px para la línea base del texto y no responde a <code>margin: auto</code>.
+            </p>
+            <p>
+                Al aplicar <code>display: block</code>, eliminamos ese espacio y habilitamos el centrado horizontal mediante márgenes automáticos:
+            </p>
+
+            <div class="caja-demo">
+                <img src="img/testimonio1.jpg" alt="Voluntaria María" class="imagen-centrada">
+            </div>
+        </section>
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 2: IMÁGENES ADAPTATIVAS O RESPONSIVAS -->
+        <section class="seccion">
+            <h2>2. Imágenes Adaptativas o Responsivas</h2>
+            <p>
+                La regla universal <code>max-width: 100%; height: auto; display: block;</code> impide que una foto de alta resolución desborde su contenedor y rompa el diseño (overflow).
+            </p>
+
+            <div class="contenedor-restringido">
+                <h3>Contenedor limitado a 300px de ancho</h3>
+                <img src="img/pine-watt-2Hzmz15wGik-unsplash.jpg" alt="Bosque protegido" class="imagen-responsiva">
+            </div>
+        </section>
+
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 3: CONTROL DE PROPORCIÓN Y ESCALADO (OBJECT-FIT) -->
+        <section class="seccion">
+            <h2>3. Control de Proporción y Escalado (object-fit)</h2>
+            <p>
+                Comparativa al asignar un alto fijo (200px) a una tarjeta de noticias:
+            </p>
+
+            <!-- Ejemplo A: fill (Deforma la imagen) -->
+            <article class="tarjeta-noticia">
+                <h3>object-fit: fill (Por defecto)</h3>
+                <img src="img/noticia01.png" alt="Reforestación" class="tarjeta__imagen tarjeta__imagen--fill">
+                <p>Estira o aplasta la foto sin conservar la relación de aspecto.</p>
+            </article>
+
+            <!-- Ejemplo B: cover (Estándar recomendado) -->
+            <article class="tarjeta-noticia">
+                <h3>object-fit: cover (Recomendado)</h3>
+                <img src="img/noticia01.png" alt="Reforestación" class="tarjeta__imagen tarjeta__imagen--cover">
+                <p>Conserva la proporción y cubre la caja recortando los sobrantes.</p>
+            </article>
+        </section>
+
+
+
+
+
+
+
+
+
+        
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- BLOQUE 4: CONTROL DEL PUNTO DE ENCUADRE (OBJECT-POSITION) -->
+        <section class="seccion">
+            <h2>4. Control del Punto de Encuadre (object-position)</h2>
+            <p>
+                Permite desplazar el punto focal cuando recortamos una foto con <code>object-fit: cover</code>:
+            </p>
+
+            <!-- Palabras clave (top center) -->
+            <div class="bloque-avatar">
+                <h3>A. Palabras clave (top center)</h3>
+                <img src="img/testimonio2.jpg" alt="Voluntario Joan" class="avatar__foto">
+                <p>Prioriza la parte superior de la imagen.</p>
+            </div>
+
+            <!-- Ajuste fino con unidades fijas (10px 20px) -->
+            <div class="bloque-avatar">
+                <h3>B. Unidades fijas (10px 20px)</h3>
+                <img src="img/testimonio2.jpg" alt="Voluntario Joan" class="avatar__foto--ajustada">
+                <p>Desplaza el encuadre 10px desde la izquierda y 20px hacia abajo.</p>
+            </div>
+
+
+                 <!-- Ajuste fino con desplazamiento negativo y amplidada -->
+            <div class="bloque-avatar">
+                <h3>C. Desplazamiento con valores negativos.</h3>
+                <img src="img/testimonio2.jpg" alt="Voluntario Joan" class="avatar__foto--ajustada2">
+                <p>Desplaza el encuadre -20px hacia arriba.</p>
+            </div>
+
+
+
+
+           
+        </section>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    </main>
+
+</body>
+
+</html>

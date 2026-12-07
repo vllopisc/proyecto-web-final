@@ -1,0 +1,326 @@
+/* ==========================================================================
+   2.9 PROPIEDADES DE FONDO (BACKGROUND) EN CSS
+   ========================================================================== */
+
+/* ESTILOS GENERALES DE LA PÁGINA */
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #333333;
+    background-color: #eeeeee;
+    margin: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.seccion {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 24px;
+    border: 1px solid #e0e0e0;
+}
+
+.seccion h2 {
+    color: #3f663f;
+    margin-bottom: 12px;
+}
+
+.seccion p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   1. BACKGROUND-COLOR
+   ========================================================================== */
+
+.cabecera {
+    background-color: #3f663f; /* Color verde corporativo */
+    color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-bottom: 4px solid #2a472a;
+}
+
+.cabecera h1 {
+    margin-bottom: 8px;
+}
+
+.caja-fondo-gris {
+    background-color: #f9f9f9; /* Gris muy suave para resaltar contenido */
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid #e0e0e0;
+}
+
+.caja-fondo-alerta {
+    background-color: #fff3e0; /* Fondo anaranjado para llamadas de atención */
+    padding: 16px;
+    margin-bottom: 12px;
+    border-left: 4px solid #e65100;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   2. BACKGROUND-IMAGE Y BACKGROUND-REPEAT
+   ========================================================================== */
+
+.tarjeta-imagen {
+    background-image: url('img/noticia01.png');
+    height: 180px;
+    padding: 20px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+/* no-repeat: Evita que la imagen se duplique en mosaico */
+.sin-repeticion {
+    background-repeat: no-repeat;
+    background-color: #2a472a; /* Fondo de respaldo mientras carga la imagen */
+}
+
+/* Cajas de muestra para repeat-x y repeat-y */
+.caja-muestra {
+    background-image: url('img/logotipo.svg');
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #cccccc;
+    background-color: #f0f0f0;
+}
+
+.repeticion-x {
+    background-repeat: repeat-x; /* Se repite solo en horizontal */
+}
+
+.repeticion-y {
+    background-repeat: repeat-y; /* Se repite solo en vertical */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   3. BACKGROUND-POSITION Y BACKGROUND-SIZE (SECCIÓN HÉROE)
+   ========================================================================== */
+
+.hero-ejemplo {
+    /* Imagen principal del héroe */
+    background-image: url('img/pine-watt-2Hzmz15wGik-unsplash.jpg');
+    
+    /* Reglas esenciales para la sección héroe */
+    background-repeat: no-repeat;
+    background-position: center center; /* Centra la imagen horizontal y verticalmente */
+    background-size: cover;             /* Escala la imagen para cubrir toda la caja sin vacíos */
+    
+    height: 250px;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.hero-ejemplo__contenido {
+    background-color: rgba(0, 0, 0, 0.6); /* Capa oscura semitransparente para legibilidad */
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   4. BACKGROUND-ATTACHMENT (EFECTO PARALLAX)
+   ========================================================================== */
+
+.bloque-fijo {
+    background-image: url('img/pine-watt-2Hzmz15wGik-unsplash.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 180px;
+    padding: 20px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+/* Comportamiento por defecto: se desplaza con la página */
+.fondo-scroll {
+    background-attachment: scroll;
+}
+
+/* Efecto Parallax: la imagen se queda fija mientras el contenido sube */
+.fondo-fixed {
+    background-attachment: fixed;
+}

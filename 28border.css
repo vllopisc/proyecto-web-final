@@ -1,0 +1,312 @@
+/* ==========================================================================
+   2.8: PROPIEDAD BORDER EN CSS
+   Ejemplos
+   ========================================================================== */
+
+/* ESTILOS GENERALES DE LA PÁGINA */
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #333333;
+    background-color: #eeeeee;
+    margin: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.seccion {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.seccion h2 {
+    color: #3f663f;
+    margin-bottom: 12px;
+}
+
+.seccion p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   1. PROPIEDADES INDIVIDUALES Y ESTILOS (border-style)
+   ========================================================================== */
+
+/* Definición analítica (3 propiedades separadas) */
+.caja-analitica {
+    border-width: 2px;
+    border-style: solid; /* ¡OBLIGATORIO! Sin estilo el borde mide 0 */
+    border-color: #3f663f;
+    background-color: #f9f9f9;
+    padding: 12px;
+    margin-bottom: 16px;
+}
+
+/* Base para los ejemplos de estilos */
+.caja-estilo {
+    background-color: #ffffff;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-width: 2px;
+    border-color: #3f663f;
+}
+
+/* Valores de border-style */
+.estilo-solid {
+    border-style: solid; /* Línea continua estándar */
+}
+
+.estilo-dashed {
+    border-style: dashed; /* Línea discontinua a base de guiones */
+    border-color: #e65100; /* Color naranja de acento */
+}
+
+.estilo-dotted {
+    border-style: dotted; /* Línea a base de puntos */
+}
+
+.estilo-double {
+    border-width: 4px; /* Un mayor grosor ayuda a apreciar la doble línea */
+    border-style: double; /* Línea doble paralela */
+}
+
+/* border-style: none (Eliminar bordes por defecto) */
+.boton-reset {
+    border: none; /* Elimina el borde gris/biselado por defecto del navegador */
+    background-color: #3f663f;
+    color: #ffffff;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   2. PROPIEDAD ABREVIADA (SHORTHAND PROPERTY: border)
+   ========================================================================== */
+
+/* Sintaxis: border: [grosor] [estilo] [color]; */
+.tarjeta {
+    border: 2px solid #e0e0e0;
+    background-color: #ffffff;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   3. BORDES ESPECÍFICOS POR LADO
+   ========================================================================== */
+
+/* Borde inferior para separar la cabecera principal */
+.cabecera {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 24px;
+    border-bottom: 3px solid #3f663f; /* Borde solo abajo */
+}
+
+.cabecera h1 {
+    color: #3f663f;
+    margin-bottom: 8px;
+}
+
+/* Borde izquierdo para destacar citas o notas de atención */
+.noticia-destacada {
+    border-left: 4px solid #e65100; /* Borde solo a la izquierda */
+    background-color: #fff3e0;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+/* Borde superior decorativo */
+.tarjeta-acento {
+    border-top: 4px solid #3f663f; /* Borde de acento superior */
+    border-right: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+    border-left: 1px solid #e0e0e0;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   4. BORDES REDONDEADOS (BORDER-RADIUS)
+   ========================================================================== */
+
+/* 1. Suavizado en múltiplos de 8px (Regla del 8) */
+.tarjeta-suave {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px; /* Aplica 8px de redondeado a las 4 esquinas */
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+/* 2. Círculo perfecto (50%) */
+.bloque-avatar {
+    margin-bottom: 16px;
+}
+
+.avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%; /* Transforma la imagen cuadrada en un círculo */
+    border: 2px solid #3f663f; /* Borde verde alrededor del avatar */
+    display: block;
+    margin-bottom: 8px;
+
+    object-fit: cover;
+}
+
+/* 3. Redondeado independiente por esquina */
+.tarjeta-esquinas {
+    border: 1px solid #e0e0e0;
+    margin-bottom: 16px;
+}
+
+.tarjeta-esquinas__cabecera {
+    background-color: #3f663f;
+    color: #ffffff;
+    padding: 10px 16px;
+    /* Orden: Superior-Izquierda, Superior-Derecha, Inferior-Derecha, Inferior-Izquierda */
+    border-radius: 8px 8px 0 0;
+}
+
+.tarjeta-esquinas__cuerpo {
+    padding: 16px;
+}

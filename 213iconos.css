@@ -1,0 +1,221 @@
+/* ==========================================================================
+   ICONOS EN CSS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   RESET GLOBAL Y ESTILOS BASE
+   -------------------------------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #333333;
+    background-color: #eeeeee;
+    padding: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cabecera {
+    background-color: #3f663f;
+    color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-bottom: 4px solid #2a472a;
+}
+
+.cabecera h1 {
+    margin-bottom: 8px;
+}
+
+.seccion {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 24px;
+    border: 1px solid #cccccc;
+}
+
+.seccion h2 {
+    color: #3f663f;
+    margin-bottom: 12px;
+}
+
+.seccion p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.caja-ejemplo {
+    background-color: #f9f9f9;
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 16px;
+}
+
+.caja-ejemplo h3 {
+    color: #3f663f;
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   1. INSERCIÓN BÁSICA Y PROPIEDADES (COLOR Y TAMAÑO)
+   ========================================================================== */
+
+/* Modificación de las propiedades básicas del icono (Código de los apuntes) */
+.icono-contacto {
+    color: #f66213;     /* Cambia el color del icono */
+    font-size: 4rem;  /* Cambia el tamaño del icono (24px) */
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   2. ESTILIZADO AVANZADO: BOTÓN CIRCULAR DE RED SOCIAL
+   ========================================================================== */
+
+.contenedor-redes {
+    margin-top: 8px;
+}
+
+/* Creación de un botón circular para redes sociales (Código de los apuntes) */
+.boton-social {
+    display: inline-block;
+    width: 2.5rem;        /* Ancho del botón (40px) */
+    height: 2.5rem;       /* Alto del botón (40px) */
+    background-color: #3f663f; /* Color de fondo verde */
+    color: #ffffff;        /* Color del icono en blanco */
+    border-radius: 50%;   /* Convierte el cuadrado en un círculo perfecto */
+    text-align: center;   /* Centra el icono horizontalmente */
+    line-height: 2.5rem;  /* Centra el icono verticalmente */
+    font-size: 1.25rem;   /* Tamaño del icono interno (20px) */
+    text-decoration: none;
+    margin-right: 8px;    /* Separación entre botones */
+    transition: background-color 0.2s ease;
+}
+
+/* Estado interactivo al pasar el ratón (Código de los apuntes) */
+.boton-social:hover {
+    background-color: #2a472a; /* Oscurece el fondo */
+}

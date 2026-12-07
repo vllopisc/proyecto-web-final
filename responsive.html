@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- Google fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Enlace a la biblioteca Font Awesome (CDNJS) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+    <!-- Hoja de estilo -->
+
+    <link rel="stylesheet" href="responsive.css">
+
+    <title>Ejemplo ONG</title>
+</head>
+
+<body>
+
+
+    <!-- HEADER CON LOGIN -->
+
+    <header class="container">
+        <nav class="menu">
+            <a href="index.html" class="menu__logo-link">
+                <img src="img/logotipo.svg" class="menu__logo-img" alt="Logotipo de la ONG">
+            </a>
+
+
+            <!-- MENÚ HAMBURGUESA -->
+            <!-- 1. El checkbox oculto que controla el estado (marcado/desmarcado) -->
+            <input type="checkbox" id="menu-toggle" class="menu__checkbox">
+
+            <!-- 2. El label vinculado al checkbox (este será nuestro icono clicable) -->
+            <label for="menu-toggle" class="menu__hamburguesa" aria-label="Abrir/Cerrar menú">
+                <i class="fas fa-bars menu__icono-abrir"></i>
+                <i class="fas fa-times menu__icono-cerrar"></i>
+            </label>
+
+
+
+            <ul class="menu__list">
+                <li class="menu__item"><a href="somos.html" class="menu__link">SOMOS</a></li>
+                <li class="menu__item"><a href="#" class="menu__link">HACEMOS</a></li>
+                <li class="menu__item"><a href="#" class="menu__link">CONTACTO</a></li>
+
+                <!-- Icono de usuario alineado a la derecha -->
+                <li class="menu__item">
+                    <a href="#" class="menu__user-link" aria-label="Acceso a área privada">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HERO ALINEADO A LA DERECHA -->
+
+        <section class="hero-right">
+            <div class="hero-right__contenedor container">
+
+                <!-- Bloque que ocupa el 50% derecho -->
+                <div class="hero-right__columna">
+                    <h1 class="hero-right__titulo">ESTO ES EL HERO</h1>
+                    <p class="hero-right__texto">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <a class="hero-right__cta" href="#">CTA</a>
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+        <!-- SECCIÓN NOTICIAS -->
+
+        <!-- SECCIÓN NOTICIAS -->
+
+        <section class="noticias container">
+            <h2 class="noticias__titulo">NOTICIAS DE NUESTRA ONG</h2>
+            <p class="noticias__subtitulo">Mantente informado sobre nuestros proyectos y actividades</p>
+
+            <div class="noticias__contenedor">
+                <article class="noticias__card">
+                    <img class="noticias__imagen" src="img/noticia01.png" alt="Imagen de la noticia 1">
+                    <div class="noticias__contenido">
+                        <h3 class="noticias__titular">Nueva campaña de reforestación</h3>
+                        <p class="noticias__texto">Hemos plantado más de 500 árboles en la zona norte del parque natural
+                            con la ayuda de nuestros voluntarios. Hemos plantado más de 500 árboles en la zona norte del
+                            parque natural con la ayuda de nuestros voluntarios.</p>
+                        <a href="#" class="noticias__enlace">Leer más</a>
+                    </div>
+                </article>
+
+                <article class="noticias__card">
+                    <img class="noticias__imagen" src="img/noticia02.png" alt="Imagen de la noticia 2">
+                    <div class="noticias__contenido">
+                        <h3 class="noticias__titular">Talleres educativos en colegios</h3>
+                        <p class="noticias__texto">Llevamos nuestra campaña de concienciación ambiental a 15 colegios de
+                            la comunidad.</p>
+                        <a href="#" class="noticias__enlace">Leer más</a>
+                    </div>
+                </article>
+
+                <article class="noticias__card">
+                    <img class="noticias__imagen" src="img/noticia03.png" alt="Imagen de la noticia 3">
+                    <div class="noticias__contenido">
+                        <h3 class="noticias__titular">Evento benéfico recauda 5.000€</h3>
+                        <p class="noticias__texto">Gracias a la solidaridad de nuestros socios hemos superado las
+                            expectativas de recaudación.</p>
+                        <a href="#" class="noticias__enlace">Leer más</a>
+                    </div>
+                </article>
+
+                <article class="noticias__card">
+                    <img class="noticias__imagen" src="img/noticia04.png" alt="Imagen de la noticia 4">
+                    <div class="noticias__contenido">
+                        <h3 class="noticias__titular">Ampliamos el programa de voluntariado</h3>
+                        <p class="noticias__texto">Incorporamos nuevas actividades y horarios para facilitar la
+                            participación de más personas.</p>
+                        <a href="#" class="noticias__enlace">Leer más</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+
+
+        <hr class="separador container">
+
+
+
+        <!-- SECCIÓN TESTIMONIOS -->
+
+        <section class="testimonios">
+            <div class="container">
+                <h2 class="testimonios__titulo">NUESTROS VOLUNTARIOS</h2>
+                <p class="testimonios__subtitulo">Nuestros voluntarios hablan sobre nuestros proyectos</p>
+
+
+                <div class="testimonios__contenedor">
+                    <article class="testimonios__card">
+                        <!-- 1. Cita del testimonio (Parte superior) -->
+                        <blockquote class="testimonios__texto">
+                            "Lorem ipsum dolor sit amet consectetur adipisicing elit."
+                        </blockquote>
+
+                        <!-- 2. Bloque del autor (Parte inferior: Foto a la izquierda, Info a la derecha) -->
+                        <div class="testimonios__autor">
+                            <!-- Foto circular -->
+                            <img class="testimonios__imagen" src="img/testimonio1.jpg" alt="Fotografía de María">
+
+                            <!-- Columna con icono, nombre y edad centrado -->
+                            <div class="testimonios__info">
+                                <i class="fa-regular fa-comment testimonios__icono" aria-hidden="true"></i>
+                                <h3 class="testimonios__nombre">María</h3>
+                                <p class="testimonios__detalles">Carcaixent <br> 33 anys</p>
+                            </div>
+                        </div>
+                    </article>
+
+
+
+
+                    <article class="testimonios__card">
+                        <!-- 1. Cita del testimonio (Parte superior) -->
+                        <blockquote class="testimonios__texto">
+                            "Lorem ipsum dolor sit amet consectetur adipisicing elit."
+                        </blockquote>
+
+                        <!-- 2. Bloque del autor (Parte inferior: Foto a la izquierda, Info a la derecha) -->
+                        <div class="testimonios__autor">
+                            <!-- Foto circular -->
+                            <img class="testimonios__imagen" src="img/testimonio2.jpg" alt="Fotografía de Pau">
+
+                            <!-- Columna con icono, nombre y edad centrado -->
+                            <div class="testimonios__info">
+                                <i class="fa-regular fa-comment testimonios__icono" aria-hidden="true"></i>
+                                <h3 class="testimonios__nombre">Pau</h3>
+                                <p class="testimonios__detalles">Museros<br> 28 anys</p>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="testimonios__card">
+                        <!-- 1. Cita del testimonio (Parte superior) -->
+                        <blockquote class="testimonios__texto">
+                            "Lorem ipsum dolor sit amet consectetur adipisicing elit."
+                        </blockquote>
+
+                        <!-- 2. Bloque del autor (Parte inferior: Foto a la izquierda, Info a la derecha) -->
+                        <div class="testimonios__autor">
+                            <!-- Foto circular -->
+                            <img class="testimonios__imagen" src="img/testimonio3.jpg" alt="Fotografía de Pau">
+
+                            <!-- Columna con icono, nombre y edad centrado -->
+                            <div class="testimonios__info">
+                                <i class="fa-regular fa-comment testimonios__icono" aria-hidden="true"></i>
+                                <h3 class="testimonios__nombre">Pau</h3>
+                                <p class="testimonios__detalles">Forna <br>30 anys</p>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="testimonios__card testimonios__card--b">
+                        <!-- 1. Cita del testimonio (Parte superior) -->
+                        <blockquote class="testimonios__texto testimonios__texto--b">
+                            "Lorem ipsum dolor sit amet consectetur adipisicing elit."
+                        </blockquote>
+
+                        <!-- 2. Bloque del autor (Parte inferior: Foto a la izquierda, Info a la derecha) -->
+                        <div class="testimonios__autor testimonios__autor--b">
+                            <!-- Foto circular -->
+                            <img class="testimonios__imagen testimonios__imagen--b" src="img/testimonio1.jpg" alt="Fotografía de Maria">
+
+                            <!-- Columna con icono, nombre y edad centrado -->
+                            <div class="testimonios__info testimonios__info--b">
+                                <i class="fa-regular fa-comment testimonios__icono testimonios__icono--b" aria-hidden="true"></i>
+                                <h3 class="testimonios__nombre testimonios__nombre--b">Maria </h3>
+                                <p class="testimonios__detalles testimonios__detalles--b">|</p>
+                                <p class="testimonios__detalles testimonios__detalles--b">Carcaixent 33 anys</p>
+                            </div>  
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- SECCIÓN CONTACTO -->
+        <section class="contacto container">
+            <h2 class="contacto__titulo">CONTÁCTANOS</h2>
+            <p class="contacto__subtitulo">¿Tienes alguna duda o quieres colaborar con nuestra ONG? Escríbenos.</p>
+
+            <form action="#" method="POST" class="contacto__form">
+
+                <!-- Fila horizontal para poner 2 campos al 50% -->
+                <div class="contacto__fila">
+                    <div class="contacto__grupo">
+                        <label for="nombre" class="contacto__label">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" class="contacto__input"
+                            placeholder="Ej. Ana García" required>
+                    </div>
+
+                    <div class="contacto__grupo">
+                        <label for="email" class="contacto__label">Correo electrónico</label>
+                        <input type="email" id="email" name="email" class="contacto__input"
+                            placeholder="ana@ejemplo.com" required>
+                    </div>
+                </div>
+
+                <!-- Campo Mensaje a ancho completo -->
+                <div class="contacto__grupo">
+                    <label for="mensaje" class="contacto__label">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" class="contacto__input contacto__input--textarea" rows="5"
+                        placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+
+                <!-- Botón de envío alineado a la derecha -->
+                <div class="contacto__acciones">
+                    <button type="submit" class="contacto__btn">Enviar mensaje</button>
+                </div>
+            </form>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__superior">
+                <div class="footer__contacto">
+                    <h3 class="footer__titulo">Contacto</h3>
+                    <div class="footer__info">
+                        <div class="footer__item">
+                            <i class="fas fa-phone"></i>
+                            <span>+34 999 999 999</span>
+                        </div>
+                        <div class="footer__item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@nuestraong.org</span>
+                        </div>
+                        <div class="footer__item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Av Blasco Ibáñez, 123 - 46013 València</span>
+                        </div>
+                    </div>
+                </div>
+
+                <nav class="footer__menu" aria-label="Navegación del pie de página">
+                    <h3 class="footer__titulo">Qué puedes hacer tú</h3>
+                    <ul class="footer__lista">
+                        <li><a href="#">Haz una donación</a></li>
+                        <li><a href="#">Actúa</a></li>
+                        <li><a href="#">Testamento solidario por el planeta</a></li>
+                        <li><a href="#">Voluntariado</a></li>
+                        <li><a href="#">Tienda</a></li>
+                        <li><a href="#">ColesxGreenpeace! Un programa educativo</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__rrss">
+                    <h3 class="footer__titulo">Síguenos</h3>
+                    <div class="footer__iconos">
+                        <a href="#" aria-label="Síguenos en Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Síguenos en Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Síguenos en Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer__separador">
+
+            <div class="footer__inferior">
+                <div class="footer__copyright">
+                    &copy; 2027 ONG. Todos los derechos reservados.
+                </div>
+                <div class="footer__legal">
+                    <a href="#">Política de privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

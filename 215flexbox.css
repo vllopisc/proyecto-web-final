@@ -1,0 +1,564 @@
+/* ==========================================================================
+   2.15: CSS FLEXBOX
+   
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   RESET GLOBAL Y ESTILOS BASE
+   -------------------------------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #333333;
+    background-color: #eeeeee;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.contenedor-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cabecera {
+    background-color: #3f663f;
+    color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-bottom: 4px solid #2a472a;
+}
+
+.cabecera h1 {
+    font-size: 1.75rem;
+    margin-bottom: 8px;
+}
+
+.seccion {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 24px;
+    border: 1px solid #cccccc;
+}
+
+.seccion h2 {
+    color: #3f663f;
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 6px;
+}
+
+.seccion p {
+    margin-top: 12px;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   ESTILOS GENERALES PARA CONTENEDORES Y ELEMENTOS FLEX (ITEMS)
+   -------------------------------------------------------------------------- */
+
+/* Estilo base para el contenedor flex (área verde clara para destacarlo) */
+.contenedor-demo {
+    background-color: #e8f5e9;
+    border: 2px dashed #3f663f;
+    padding: 10px;
+    margin-bottom: 16px;
+}
+
+/* Estilo base para los elementos hijos (Flex Items) */
+.item {
+    background-color: #3f663f;
+    color: #ffffff;
+    padding: 12px 16px;
+    margin: 6px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 4px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   1. ACTIVAR EL CONTEXTO FLEX (display)
+   -------------------------------------------------------------------------- */
+
+.display-flex {
+    display: flex; /* Ocupa el 100% del ancho (bloque) */
+}
+
+.display-inline-flex {
+    display: inline-flex; /* Ocupa solo el ancho de sus elementos (en línea) */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   2. DIRECCIÓN DEL EJE PRINCIPAL (flex-direction)
+   -------------------------------------------------------------------------- */
+
+.dir-column {
+    display: flex;
+    flex-direction: column; /* Columna vertical */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   3. CONTROL DEL SALTO DE LÍNEA (flex-wrap)
+   -------------------------------------------------------------------------- */
+
+.wrap-wrap {
+    display: flex;
+    flex-wrap: wrap; /* Permite saltos de línea adaptativos */
+}
+
+.item-ancho {
+    width: 180px; /* Ancho fijo para forzar el salto de línea al no caber todos */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   4. ALINEACIÓN EN EL EJE PRINCIPAL (justify-content)
+   -------------------------------------------------------------------------- */
+
+.justify-center {
+    display: flex;
+    justify-content: center;
+}
+
+.justify-space-around {
+    display: flex;
+    justify-content: space-around;
+}
+
+.justify-space-between {
+    display: flex;
+    justify-content: space-between;
+}
+
+.justify-space-evenly {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.justify-flex-end {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   5. ALINEACIÓN EN EL EJE CRUZADO (align-items)
+   -------------------------------------------------------------------------- */
+
+.alto-fijo {
+    height: 150px; /* Se define altura para visualizar el eje vertical */
+}
+
+.align-center {
+    display: flex;
+    align-items: center; /* Centra los elementos verticalmente */
+}
+
+.align-flex-end {
+    display: flex;
+    align-items: flex-end; /* Alinea los elementos en la parte inferior */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   6. EL CENTRADO PERFECTO (True Centering)
+   -------------------------------------------------------------------------- */
+
+/* Código CSS exacto de los apuntes */
+.tarjeta-hero {
+    display: flex;
+    justify-content: center; /* Centrado horizontal (Eje Principal) */
+    align-items: center;     /* Centrado vertical (Eje Cruzado) */
+    height: 300px;           /* Se requiere una altura para centrar verticalmente */
+    background-color: #3f663f;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+.mensaje {
+    background-color: #ffffff;
+    color: #3f663f;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------
+   7. ALINEACIÓN DE MÚLTIPLES LÍNEAS (align-content)
+   -------------------------------------------------------------------------- */
+
+.alto-multilinea {
+    height: 350px; /* Requiere altura fija para generar espacio libre sobrante */
+}
+
+/* align-content: center */
+.align-content-center {
+    display: flex;
+    flex-wrap: wrap;       /* Obligatorio para align-content */
+    align-content: center; /* Empaqueta todas las filas en el centro */
+}
+
+/* align-content: space-evenly */
+.align-content-space-evenly {
+    display: flex;
+    flex-wrap: wrap;             /* Obligatorio para align-content */
+    align-content: space-evenly; /* Espaciado idéntico entre filas y bordes */
+}
+
+.item-fijo {
+    width: 100px; /* Fuerza múltiples filas */
+}
